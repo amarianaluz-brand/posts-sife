@@ -138,10 +138,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 
 /* destaques novos (19/12/2026) */
 .destaque.novo { width: 72px; background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; }
-.destaque.novo img { width: 64px; height: 64px; border: 2px solid var(--planejado); }
-.destaque.novo.r-aprovado img { border-color: var(--aprovado); }
-.destaque.novo.r-ajuste_pedido img { border-color: var(--ajuste_pedido); }
-.destaque.novo.r-ajustado img { border-color: var(--ajustado); }
+.destaque.novo img { width: 64px; height: 64px; padding: 0; border: 0; }  /* bolinha só com a foto, cheia (Mari, 19/12/2026) */
 .destaque.novo small { display: block; font-size: 10px; color: var(--suave); white-space: nowrap; }
 .destaque.novo small .ponto { width: 6px; height: 6px; margin-right: 2px; }
 .dica-destaques { margin: -4px 16px 8px; font-size: 12px; color: var(--suave); }
