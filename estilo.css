@@ -146,3 +146,10 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }
 .chip { padding: 6px 10px; border-radius: 16px; background: var(--cinza); font: inherit; font-size: 13px; font-weight: 600; border: 1px solid transparent; }
 .chip.ativa { background: #e3eaf3; border-color: var(--azul); color: var(--azul); }
+
+/* tela do nome */
+.entrada { position: fixed; inset: 0; background: rgba(15,20,25,.55); z-index: 50; display: flex; align-items: center; justify-content: center; padding: 20px; }
+.entrada .cartao { background: #fff; border-radius: 16px; padding: 22px 18px; width: 100%; max-width: 360px; display: flex; flex-direction: column; gap: 10px; }
+.entrada .cartao b { font-size: 18px; }
+.entrada .escolhas { display: flex; gap: 8px; }
+.entrada input { width: 100%; font: inherit; padding: 11px; border: 1px solid var(--linha); border-radius: 10px; }

@@ -4,6 +4,11 @@
 const ENVIO_URL = 'https://script.google.com/macros/s/AKfycbwv2sAQyzgBzF7mvRX7HKmD22e9IGGQnlLS3hNO1tgaLMMrH1uG-tbo1Hnlj9LdEv4/exec';
 const CHAVE = 'posts-sife-v1';
 const CLIENTE = 'Sícella';
+const EQUIPE = ['Mari'];  // quem é da StudioLuz (histórico em cinza; o resto aparece na cor do cliente)
+const CHAVE_NOME = CHAVE + '-nome';
+let NOME = (() => { try { return localStorage.getItem(CHAVE_NOME) || ''; } catch { return ''; } })();
+const autorDe = (a) => a.autor || CLIENTE;
+const classeDe = (quem) => (EQUIPE.includes(quem) ? '' : 'cliente');
 const NOMES = { planejado: 'planejado', standby: 'stand-by', ajuste_pedido: 'ajuste pedido', ajustado: 'ajustado', aprovado: 'aprovado', no_ar: 'no ar' };
 const QUEM = { mari: 'Mari', sicella: 'reels Sícella' };
 const ICONES = {
@@ -60,6 +65,7 @@ function arquivoB64(blob) {
 }
 async function gravar(acao, extra = {}) {
   acao.uid = Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  acao.autor = NOME || CLIENTE;
   const lista = lerLocal(); lista.push(acao);
   try { localStorage.setItem(CHAVE, JSON.stringify(lista)); } catch { /* sem armazenamento: segue só na tela */ }
   if (!ENVIO_URL) return;
@@ -259,8 +265,8 @@ function desenhar() {
   if (!ehDestaque(p)) corpo.push(el('div', { class: 'bloco' }, el('h3', {}, 'Legenda'),
     el('div', { class: 'legenda-post' + (p.legenda ? '' : ' vazia') }, p.legenda || 'Legenda ainda a definir.')));
 
-  const linhas = [...(p.historico || []).map((h) => ({ ...h, classe: h.quem === CLIENTE ? 'cliente' : '' })),
-    ...minhas.map((a) => ({ versao: a.versao, quando: a.quando, quem: CLIENTE, classe: 'cliente', pendente: !!a.local, texto: textoDa(a), momento: a.momento, quadro: a.quadro }))];
+  const linhas = [...(p.historico || []).map((h) => ({ ...h, classe: classeDe(h.quem) })),
+    ...minhas.map((a) => ({ versao: a.versao, quando: a.quando, quem: autorDe(a), classe: classeDe(autorDe(a)), pendente: !!a.local, texto: textoDa(a), momento: a.momento, quadro: a.quadro }))];
   corpo.push(el('div', { class: 'bloco' }, el('h3', {}, ehDestaque(p) ? 'Histórico deste destaque' : 'Histórico deste post'),
     linhas.length ? el('ul', { class: 'historico' }, linhas.map((h) => el('li', { class: h.classe },
       el('div', { class: 'cab' }, el('b', {}, h.quem), ' · ' + h.quando + ' · v' + h.versao, h.pendente && el('span', { class: 'pendente' }, 'só neste aparelho')),
@@ -339,10 +345,10 @@ const respostaDa = (uid) => (D.respostas || []).find((r) => r.para === uid);
 function catDa(a) { return a.categoria || (a.tipo === 'duvida' ? 'duvida' : a.resposta === 'gostei' ? 'gostei' : 'ideia'); }
 function chatView() {
   const ac = ler().filter((a) => a.id === 'chat' || (a.id === 'duvidas' && a.tipo === 'duvida') || (a.id === 'ideias' && ['ideia', 'ideia_explica'].includes(a.tipo)));
-  const msgs = [bolhaBot('Oi, Sícella! Aqui é o nosso chat: mande ideias, dúvidas, sugestões ou um post que você gostou. Pode ser texto, link ou áudio. A Mari vê tudo e responde por aqui.')];
+  const msgs = [bolhaBot('Oi' + (NOME ? ', ' + NOME : '') + '! Aqui é o nosso chat: mande ideias, dúvidas, sugestões ou um post que você gostou. Pode ser texto, link ou áudio. A Mari vê tudo e responde por aqui.')];
   for (const a of ac) {
     const cat = catDa(a), rot = (CATEGORIAS.find(([k]) => k === cat) || CATEGORIAS[0])[1];
-    msgs.push(el('div', { class: 'bolha eu' }, el('div', { class: 'sobre' }, rot + (a.post ? ' · sobre: ' + ((achar(a.post) || {}).titulo || a.post) : '')),
+    msgs.push(el('div', { class: 'bolha eu' }, el('div', { class: 'sobre' }, autorDe(a) + ' · ' + rot + (a.post ? ' · sobre: ' + ((achar(a.post) || {}).titulo || a.post) : '')),
       ...linkar(a.texto), a.audio ? el('div', {}, '🎙 áudio de ' + a.audio + ' s') : null, el('span', { class: 'quando' }, a.quando)));
     const r = respostaDa(a.uid);
     msgs.push(r ? bolhaBot(el('b', {}, 'Mari: '), ...linkar(r.texto), el('span', { class: 'quando' }, r.quando || '')) : bolhaBot(RESPOSTA_BOT[cat] || RESPOSTA_BOT.ideia));
@@ -400,6 +406,24 @@ document.querySelectorAll('.abas button').forEach((b) => b.addEventListener('cli
 $('#voltar').addEventListener('click', () => { if (history.state && history.state.id) history.back(); else { history.replaceState(null, '', location.pathname); fechar(); } });
 window.addEventListener('popstate', () => { const id = decodeURIComponent(location.hash.slice(1)); if (id && achar(id)) abrir(id, false); else fechar(); });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && aberto) $('#voltar').click(); });
+/* ---------- quem está usando (pedido do nome, guardado neste aparelho) ---------- */
+function mostrarNome() { $('#quem-sou').textContent = NOME ? 'Você: ' + NOME + ' · trocar' : 'Quem é você?'; }
+function pedirNome(obrigatorio) {
+  const fundo = el('div', { class: 'entrada' });
+  const salvar = (n) => { n = String(n || '').trim(); if (!n) return avisar('Escreva o seu nome.');
+    NOME = n; try { localStorage.setItem(CHAVE_NOME, n); } catch {} fundo.remove(); mostrarNome(); if (D) { montarGrade(); if (aberto) desenhar(); } };
+  const campo = el('input', { type: 'text', placeholder: 'Ou escreva o seu nome', autocomplete: 'name', onkeydown: (e) => { if (e.key === 'Enter') salvar(campo.value); } });
+  fundo.append(el('div', { class: 'cartao' },
+    el('b', {}, 'Quem está aprovando?'),
+    el('p', { class: 'dica' }, 'Assim cada aprovação e cada pedido fica registrado com o nome certo. Você só escolhe uma vez neste aparelho.'),
+    el('div', { class: 'escolhas' }, [CLIENTE, ...EQUIPE].map((n) => el('button', { class: 'botao', onclick: () => salvar(n) }, n))),
+    campo, el('button', { class: 'botao azul', onclick: () => salvar(campo.value) }, 'Entrar'),
+    !obrigatorio && el('button', { class: 'botao', onclick: () => fundo.remove() }, 'Cancelar')));
+  document.body.append(fundo);
+}
+$('#quem-sou').addEventListener('click', () => pedirNome(false));
+mostrarNome(); if (!NOME) pedirNome(true);
+
 fetch('posts.json', { cache: 'no-store' }).then((r) => r.json()).then((d) => {
   D = d; montarPerfil(); montarGrade(); carregarRemotas();
   const id = decodeURIComponent(location.hash.slice(1)); if (id && achar(id)) abrir(id, false);
