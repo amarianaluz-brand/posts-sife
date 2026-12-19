@@ -42,6 +42,123 @@
   ],
   "avatar": "artes/perfil/avatar.jpg"
  },
+ "destaques": [
+  {
+   "id": "dest-1",
+   "nome": "Diagnóstico",
+   "titulo": "Destaque 1 · Diagnóstico",
+   "tipo": "destaque",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "nota": "",
+   "slides": [
+    "artes/dest-1/01.jpg",
+    "artes/dest-1/02.jpg",
+    "artes/dest-1/03.jpg",
+    "artes/dest-1/04.jpg",
+    "artes/dest-1/05.jpg",
+    "artes/dest-1/06.jpg",
+    "artes/dest-1/07.jpg",
+    "artes/dest-1/08.jpg",
+    "artes/dest-1/09.jpg"
+   ],
+   "bolinha": "artes/dest-1/bolinha.jpg",
+   "capa": "artes/dest-1/capa.jpg"
+  },
+  {
+   "id": "dest-2",
+   "nome": "Sícella",
+   "titulo": "Destaque 2 · Sícella",
+   "tipo": "destaque",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "nota": "",
+   "slides": [
+    "artes/dest-2/01.jpg",
+    "artes/dest-2/02.jpg",
+    "artes/dest-2/03.jpg",
+    "artes/dest-2/04.jpg",
+    "artes/dest-2/05.jpg",
+    "artes/dest-2/06.jpg",
+    "artes/dest-2/07.jpg",
+    "artes/dest-2/08.jpg",
+    "artes/dest-2/09.jpg"
+   ],
+   "bolinha": "artes/dest-2/bolinha.jpg",
+   "capa": "artes/dest-2/capa.jpg"
+  },
+  {
+   "id": "dest-3",
+   "nome": "Método",
+   "titulo": "Destaque 3 · Método",
+   "tipo": "destaque",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "nota": "",
+   "slides": [
+    "artes/dest-3/01.jpg",
+    "artes/dest-3/02.jpg",
+    "artes/dest-3/03.jpg",
+    "artes/dest-3/04.jpg",
+    "artes/dest-3/05.jpg",
+    "artes/dest-3/06.jpg",
+    "artes/dest-3/07.jpg",
+    "artes/dest-3/08.jpg",
+    "artes/dest-3/09.jpg",
+    "artes/dest-3/10.jpg"
+   ],
+   "bolinha": "artes/dest-3/bolinha.jpg",
+   "capa": "artes/dest-3/capa.jpg"
+  },
+  {
+   "id": "dest-4",
+   "nome": "História",
+   "titulo": "Destaque 4 · História",
+   "tipo": "destaque",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "nota": "",
+   "slides": [
+    "artes/dest-4/01.jpg",
+    "artes/dest-4/02.jpg",
+    "artes/dest-4/03.jpg",
+    "artes/dest-4/04.jpg",
+    "artes/dest-4/05.jpg",
+    "artes/dest-4/06.jpg",
+    "artes/dest-4/07.jpg",
+    "artes/dest-4/08.jpg",
+    "artes/dest-4/09.jpg",
+    "artes/dest-4/10.jpg"
+   ],
+   "bolinha": "artes/dest-4/bolinha.jpg",
+   "capa": "artes/dest-4/capa.jpg"
+  },
+  {
+   "id": "dest-5",
+   "nome": "Feedbacks",
+   "titulo": "Destaque 5 · Feedbacks",
+   "tipo": "destaque",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "nota": "",
+   "slides": [
+    "artes/dest-5/01.jpg",
+    "artes/dest-5/02.jpg",
+    "artes/dest-5/03.jpg",
+    "artes/dest-5/04.jpg",
+    "artes/dest-5/05.jpg",
+    "artes/dest-5/06.jpg",
+    "artes/dest-5/07.jpg"
+   ],
+   "bolinha": "artes/dest-5/bolinha.jpg",
+   "capa": "artes/dest-5/capa.jpg"
+  }
+ ],
  "posts": [
   {
    "id": "post-1",
