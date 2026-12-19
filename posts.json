@@ -1,0 +1,1152 @@
+{
+ "atualizado": "2026-12-19",
+ "perfil": {
+  "usuario": "sife.arquitetura",
+  "nome": "Sife Arquitetura | Soluções completas",
+  "categoria": "",
+  "posts": "63",
+  "seguidores": "1.994",
+  "seguindo": "1.164",
+  "bio": [
+   "🧠 Projetando sonhos físicos e emocionais",
+   "🛋️ Especialista em bem-estar e prosperidade nos ambientes",
+   "📍Projetos autorais para Brasília e todo o Brasil",
+   "SHCS CRS 502, Brasília"
+  ],
+  "link": "forms.gle/HnEqKbg6wQ13buiC9 e mais 1",
+  "destaques": [
+   {
+    "nome": "PROJETO PETIT",
+    "img": "artes/perfil/destaque-1.jpg"
+   },
+   {
+    "nome": "Dia a dia",
+    "img": "artes/perfil/destaque-2.jpg"
+   },
+   {
+    "nome": "Regularizacao",
+    "img": "artes/perfil/destaque-3.jpg"
+   },
+   {
+    "nome": "Na rua",
+    "img": "artes/perfil/destaque-4.jpg"
+   },
+   {
+    "nome": "Viagens",
+    "img": "artes/perfil/destaque-5.jpg"
+   },
+   {
+    "nome": "Nas lojas",
+    "img": "artes/perfil/destaque-6.jpg"
+   }
+  ],
+  "avatar": "artes/perfil/avatar.jpg"
+ },
+ "posts": [
+  {
+   "id": "post-1",
+   "data": "2026-12-21",
+   "titulo": "Trajetória e história da Sife",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "aprovado",
+   "versao": 2,
+   "legenda": "Antes de ser escritório, a Sife foi um jeito de ver o mundo: deixar mais claro e mais organizado cada caminho por onde passamos.\n\nForam quase 15 anos entre estudos, obras e projetos. Em 2021, nasceu o nome. Em 2025, vieram a marca registrada e a nossa sala. Em 2026, a equipe, os processos e um método próprio.\n\nJá não é apenas sobre a Sícella, mas sobre a Sife como escritório. Ninguém faz nada grandioso sozinho!\n\nPor aqui, tudo começa por uma pergunta: como você vive? É assim que protegemos sonhos e patrimônios através da arquitetura, do início ao fim.\n\nSe a sua história de construir está começando, vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    },
+    {
+     "versao": 2,
+     "quando": "17/12",
+     "quem": "Sícella",
+     "texto": "Aprovou a Semana 1 (\"PRIMEIRA SEMANA ajustada, pode seguir e programar\"). No card 6: \"sei que eu tinha colocado, mas vendo agora é melhor este\"."
+    }
+   ],
+   "slides": [
+    "artes/post-1/01.jpg",
+    "artes/post-1/02.jpg",
+    "artes/post-1/03.jpg",
+    "artes/post-1/04.jpg",
+    "artes/post-1/05.jpg",
+    "artes/post-1/06.jpg",
+    "artes/post-1/07.jpg",
+    "artes/post-1/08.jpg",
+    "artes/post-1/09.jpg",
+    "artes/post-1/10.jpg",
+    "artes/post-1/11.jpg",
+    "artes/post-1/12.jpg"
+   ],
+   "capa": "artes/post-1/capa.jpg"
+  },
+  {
+   "id": "post-2",
+   "data": "2026-12-23",
+   "titulo": "Começar bem muda tudo (fixado)",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "aprovado",
+   "versao": 2,
+   "legenda": "Por aqui, uma das nossas premissas é esta: começar pelo jeito certo!\n\nConstruir ou reformar é uma das decisões mais importantes na vida de uma família. Por isso, o nosso primeiro passo é leve: uma conversa breve, por chamada de vídeo, presencial ou por formulário, para entendermos o que você deseja e se somos o escritório certo para o seu projeto.\n\nDepois vem a proposta. Após a contratação, começa uma escuta ativa e cuidadosa, em que você é o assunto principal: a sua rotina, todos que vão morar ou usar o espaço e aquilo de que vocês não abrem mão.\n\nArquitetura é escuta antes de qualquer desenho, metodologia antes da execução da obra e tranquilidade durante todo o processo criativo.\n\nSe você concorda com a gente, vamos agendar esse bate-papo? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    },
+    {
+     "versao": 2,
+     "quando": "17/12",
+     "quem": "Sícella",
+     "texto": "Aprovou a Semana 1."
+    }
+   ],
+   "slides": [
+    "artes/post-2/01.jpg",
+    "artes/post-2/02.jpg",
+    "artes/post-2/03.jpg",
+    "artes/post-2/04.jpg",
+    "artes/post-2/05.jpg",
+    "artes/post-2/06.jpg"
+   ],
+   "capa": "artes/post-2/capa.jpg"
+  },
+  {
+   "id": "post-3",
+   "data": "2027-01-04",
+   "titulo": "Todo mundo conhece alguém que viu o orçamento estourar",
+   "tipo": "reels",
+   "quem": "sicella",
+   "status": "aprovado",
+   "versao": 2,
+   "legenda": "Todo mundo conhece alguém que sonhou alto na fase do projeto arquitetônico e, na hora da obra, viu que aquele projeto ia muito além do orçamento que podia investir. Talvez você conheça. Ou talvez seja você.\n\nA arquitetura precisa ser executada, e para isso precisa de design, bem-estar e o estudo de viabilidade financeira: os nossos pilares para uma arquitetura de sucesso.\n\nPor aqui, o projeto é criado com base no seu orçamento. O Estudo de Viabilidade Financeira traduz em valores a casa que você imagina e mostra o investimento de cada ambiente. Com ele, você toma todas as decisões antes de chegar ao canteiro de obra.\n\nSe você está pensando em construir, vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "roteiro": "Texto da capa: Todo mundo conhece alguém que começou uma obra e viu o orçamento estourar.\n\nRoteiro (35 a 40 s):\n1. Gancho (0 a 3 s): \"Todo mundo conhece alguém que começou uma obra e viu o orçamento estourar. Talvez você também conheça.\" acrescentar: OU VOCÊ SEJA ESSA PESSOA\n\n2. \"E a história costuma ser parecida: a obra começou sem ninguém saber até onde ela ia.\"  A história é sempre a mesma: sonhou muito no projeto e quando foi executar viu que aquele sonho não foi planejado.\n\n3. Virada: \"O problema quase NÃO nasce na obra. Nasce antes, quando o sonho ainda não foi traduzido . para o seu orçamento.\n\n4. \"Por isso, por aqui o projeto é criado lado a lado com o seu orçamento. Com Estudo de Viabilidade Financeira, ele mostra se a casa que você sonha cabe dentro do seu orçamento.\"\n\n5. Fecho: \"Se você está pensando em construir, comece pelo planjeamento financeiro. Vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\"\n\nOrientações:\nTexto na tela\n\"Começou sem saber até onde ia.\" / \"Número antes do tijolo.\" / \"Link na bio.\" \n\nComeçou a obra e precisou parar/ Orcamento antes do canteiro/ Link na Bio\n\nComo gravar\nMesa do escritório, plano médio, uniforme azul, tom calmo (é nomear o medo, sem assustar).\n\nAtenção na fala\nNão culpar profissional, construtora nem cliente. Dizer \"reduz o risco\", nunca prometer que o orçamento não estoura.",
+   "nota": "Capa e roteiro aprovados. Falta gravar: mande aqui o roteiro oficial em áudio, se quiser.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    },
+    {
+     "versao": 2,
+     "quando": "17/12",
+     "quem": "Sícella",
+     "texto": "Aprovou a capa e ajustou o roteiro no deck: \"ou você seja essa pessoa\" no gancho, a história do sonho sem planejamento e o texto na tela."
+    }
+   ],
+   "slides": [
+    "artes/post-3/01.jpg"
+   ],
+   "capa": "artes/post-3/capa.jpg"
+  },
+  {
+   "id": "post-4",
+   "data": "2027-01-05",
+   "titulo": "Crença 1: o projeto precisa se tornar obra construída",
+   "tipo": "reels",
+   "quem": "sicella",
+   "status": "aprovado",
+   "versao": 2,
+   "legenda": "O projeto de arquitetura precisa se tornar uma obra construída!\n\nUm desenho bonito que a família não consegue executar é um sonho guardado na gaveta. Por aqui, o projeto nasce em paralelo com o orçamento, e só assim é possível construir com fluidez, método e responsabilidade.\n\nA beleza e o bem-estar são os pontos de partida. A obra pronta é o nosso compromisso.\n\nEsta é a primeira de uma série sobre aquilo em que acreditamos. Vamos agendar uma reunião? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "roteiro": "Texto da capa: Na Sife, nós acreditamos que... o projeto de arquitetura precisa se tornar uma obra construída.\n\nRoteiro (25 a 30 s):\n1. Gancho: \"O projeto de arquitetura precisa se tornar uma obra construída!\"\n\n2. \"Um desenho lindo que a família não consegue construir é um sonho guardado na gaveta.\"\n\n3. \"Por aqui, seguimos para a obra com um planejamento financeiro feito: o projeto precisa caber no orçamento e no que é possível executar.\"\n\n4. Virada: \"Do design ao bem-estar até a construcao é o nosso compromisso.\"\n\n5. Fecho: \"Na Sife, nós acreditamos nisso. Se você quer um projeto que vira OBRA construida, vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\"\n\nOrientações:\nTexto na tela\nA frase da crença, fixa no terço de cima durante todo o vídeo.\nComo gravar\nEscritório, plano médio frontal, 1 take longo e 1 de segurança. É o primeiro da série: a capa define o padrão visual das outras crenças.\nAtenção na fala\nSem comparação com outros profissionais.",
+   "nota": "Capa e roteiro aprovados. Falta gravar.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    },
+    {
+     "versao": 2,
+     "quando": "17/12",
+     "quem": "Sícella",
+     "texto": "Aprovou a capa e reescreveu os tópicos 3 a 5 do roteiro no deck."
+    }
+   ],
+   "slides": [
+    "artes/post-4/01.jpg"
+   ],
+   "capa": "artes/post-4/capa.jpg"
+  },
+  {
+   "id": "post-5",
+   "data": "2026-12-29",
+   "titulo": "Método do escritório (fixado)",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "aprovado",
+   "versao": 2,
+   "legenda": "Toda casa tem uma história e ela começa muito antes da construção da primeira parede: no projeto de arquitetura.\n\nCriamos o Método da Sife para responder, na ordem certa, às perguntas de quem vai construir ou reformar: o que existe hoje, como você quer viver, como pode ser, se cabe no seu orçamento, quais são as normas e legislações da cidade, quais serão as decisões finais, se tudo conversa entre si, se quem constrói sabe o que fazer e se a obra será executada como foi aprovada.\n\nSão etapas conduzidas pela mesma equipe, do início ao fim. É o nosso jeito de entregar com muita atenção, metodologia e fluidez a quem confia em nós.\n\nVamos agendar uma reunião e falar sobre esses passos? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "nota": "Falta você responder: Nomes e ordem das etapas; se a etapa 5 se chama \"Projeto legal\"; a expressão \"dupla checagem do nosso time\"; no card 3, \"com o fornecedor certo\".",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    },
+    {
+     "versao": 2,
+     "quando": "17/12",
+     "quem": "Sícella",
+     "texto": "Aprovou a Semana 1."
+    }
+   ],
+   "slides": [
+    "artes/post-5/01.jpg",
+    "artes/post-5/02.jpg",
+    "artes/post-5/03.jpg",
+    "artes/post-5/04.jpg",
+    "artes/post-5/05.jpg",
+    "artes/post-5/06.jpg",
+    "artes/post-5/07.jpg",
+    "artes/post-5/08.jpg",
+    "artes/post-5/09.jpg",
+    "artes/post-5/10.jpg",
+    "artes/post-5/11.jpg",
+    "artes/post-5/12.jpg",
+    "artes/post-5/13.jpg",
+    "artes/post-5/14.jpg"
+   ],
+   "capa": "artes/post-5/capa.jpg"
+  },
+  {
+   "id": "post-20",
+   "data": "2026-12-28",
+   "titulo": "Sobre a Sícella (fixado)",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "ajuste_pedido",
+   "versao": 2,
+   "legenda": "Se você chegou até aqui, espero que fique!\n\nEu sou a Sícella Fernandes, Arquiteta e Urbanista, e uma pergunta guia o meu trabalho:\n\n\"Se eu não entendo sobre pessoas, como poderei projetar para elas?\"\n\nQuando entendemos a importância do nosso ofício, tudo fica mais claro, e repassar isso a quem servimos é fácil. Primeiro, eu escuto. Depois, planejo o caminho (eu acho muito chique planejar!) e conduzo cada etapa junto com a minha equipe.\n\nSe você está pensando em construir ou reformar, vamos agendar uma reunião? Me chame no direct ou, se preferir, no link da bio.",
+   "nota": "A Mari está trocando a foto da capa por uma de 2024 (cabelo para trás) e aplicando os cards 5 e 7. Falta você responder: Se a primeira conversa é feita por ela; se \"50 minutos sobre a vida e 10 sobre o projeto\" continua verdadeiro; a passagem por construtoras e o ano de 2025 no card 3.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    },
+    {
+     "versao": 2,
+     "quando": "17/12",
+     "quem": "Sícella",
+     "texto": "\"Mari, vamos trocar essa foto por uma minha de 2024, com o cabelo pra trás? Quero impacto. Acho o meu sorriso muito ruim nessa.\" Card 5: colocou a frase entre aspas. Card 7: \"Eu acho muito elegante planejar!\"."
+    }
+   ],
+   "slides": [
+    "artes/post-20/01.jpg",
+    "artes/post-20/02.jpg",
+    "artes/post-20/03.jpg",
+    "artes/post-20/04.jpg",
+    "artes/post-20/05.jpg",
+    "artes/post-20/06.jpg",
+    "artes/post-20/07.jpg",
+    "artes/post-20/08.jpg",
+    "artes/post-20/09.jpg",
+    "artes/post-20/10.jpg"
+   ],
+   "capa": "artes/post-20/capa.jpg"
+  },
+  {
+   "id": "post-e1",
+   "data": "2026-12-22",
+   "titulo": "Natal",
+   "tipo": "reels",
+   "quem": "sicella",
+   "status": "ajuste_pedido",
+   "versao": 2,
+   "legenda": "No Natal, a casa mais bonita é aquela em que todos cabem à mesa!\n\nUma mesa que se estende, uma cozinha que acolhe quem quer ajudar, um espaço para as crianças e um canto para quem deseja descansar. Receber bem também é uma questão de projeto.\n\nToda a equipe da Sife deseja a você um Natal com a família reunida, com gratidão por tudo o que este ano construiu.\n\nQuando chegar a hora de pensar na sua casa, estaremos por aqui. Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "roteiro": "Texto da capa: A casa onde todos cabem à mesa.\n\nRoteiro (25 a 30 s):\n1. Gancho: \"No Natal, a casa mais bonita é aquela em que todos cabem à mesa.\"\n\n2. \"A mesa que estica, a cozinha que recebe ajuda, o canto onde as crianças brincam e ninguém tropeça.\"\n\n3. \"Isso acontece porque alguém pensou em quem chega.\"\n\n4. Fecho: \"Que a sua casa receba bem quem você ama. E, quando chegar a hora de pensar nela, chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\"\n\nOrientações:\nTexto na tela\n\"A casa onde todos cabem à mesa.\"\n\nComo gravar\nTakes de mesa posta em projeto liberado ou na sua casa, sem rostos de terceiros. Sem decoração exagerada.\n\nAtenção na fala\nFé no subtexto (família reunida, gratidão). Sem ostentação.\n\nPara confirmar\n[CONFIRMAR] Onde gravar a mesa posta e o prazo de resposta das mensagens no fim do ano.",
+   "nota": "Você pediu outro formato para o Natal. A Mari vai trazer uma opção nova aqui. Validade: 22/12.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    },
+    {
+     "versao": 2,
+     "quando": "17/12",
+     "quem": "Sícella",
+     "texto": "\"É possível fazer outro post?\" No WhatsApp: \"a do Natal, pode ser outro formato?\""
+    }
+   ],
+   "slides": [
+    "artes/post-e1/01.jpg"
+   ],
+   "capa": "artes/post-e1/capa.jpg"
+  },
+  {
+   "id": "post-e2",
+   "data": "2026-12-30",
+   "titulo": "Ano Novo",
+   "tipo": "reels",
+   "quem": "sicella",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Para 2027, desejamos que o sonho da sua casa construída ou reformada aconteça!\n\nSabemos quantas vezes o seu coração bate mais forte ao ver as referências e você já se imagina tomando um café da manhã, sem pressa, com as pessoas que ama, dentro da sua casa. Ou até mesmo quando já se vê dentro do seu closet, escolhendo a roupa para um encontro especial ou uma reunião importante.\n\nEm 2027, desejamos realizar isso junto de você!\n\nAlém disso, desejamos que as decisões importantes sejam tomadas com planejamento, que a decoração, o estilo e o design que você sempre sonhou estejam totalmente dentro do seu orçamento e que tudo isso seja pensado antes de ir para o canteiro de obra.\n\nSomos gratos pela confiança de cada família que caminhou conosco em 2026. Realmente, ninguém faz nada grandioso sozinho!\n2027 é o ano de tirar esse sonho da imaginação e torná-lo realidade. Vamos fazer isso juntos? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\n",
+   "roteiro": "Texto da capa: O que nós desejamos para você em 2027.\n\nRoteiro (25 a 30 s):\n\"Para 2027, eu desejo que o sonho da sua casa aconteça.\"\n\"Eu sei quantas vezes o seu coração bate mais forte ao ver as referências, e você já se imagina tomando um café da manhã sem pressa, com quem ama.\"\n\"Ou dentro do seu closet, escolhendo a roupa para um encontro especial.\"\n\"Que tudo isso seja planejado dentro do seu orçamento, antes de ir para o canteiro de obra.\"\n\"Feliz 2027! Este é o ano de tirar esse sonho da imaginação. Vamos fazer isso juntos? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\"\n\nGancho: \"Quantas vezes o seu coração já bateu mais forte vendo uma referência de casa?\"\n\"Você já se imagina ali, tomando um café da manhã sem pressa, com quem você ama. Ou no seu closet, escolhendo a roupa para um encontro especial.\"\nVirada: \"Para 2027, eu desejo que esse sonho aconteça. Com o design que você sempre quis, dentro do seu orçamento e com tudo planejado antes do canteiro de obra.\"\n\"Obrigada a cada família que caminhou com a gente em 2026. Ninguém faz nada grandioso sozinho!\"\nFecho: \"2027 é o ano de tirar esse sonho da imaginação. Vamos fazer isso juntos? Chama a gente no direct ou no WhatsApp do link da bio.\"\n\nOrientações:\nTexto na tela\n\"Uma casa com direção.\"\nComo gravar\nEscritório arrumado, luz de fim de tarde, plano médio, uniforme azul.\nAtenção na fala\nSem números do ano (crescimento, quantidade de obras) sem comprovação.",
+   "nota": "Validade: 30/12.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    },
+    {
+     "versao": 2,
+     "quando": "17/12",
+     "quem": "Sícella",
+     "texto": "Reescreveu o roteiro no deck (versão com gancho \"Quantas vezes o seu coração já bateu mais forte...\")."
+    }
+   ],
+   "slides": [
+    "artes/post-e2/01.jpg"
+   ],
+   "capa": "artes/post-e2/capa.jpg"
+  },
+  {
+   "id": "post-e3",
+   "data": "2027-01-06",
+   "titulo": "Planejar 2027",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Quer construir ou reformar em 2027? Comece com o planejamento!\n\nAntes do primeiro tijolo, é preciso entender o que a família precisa, conhecer o terreno ou o imóvel e descobrir se a casa cabe no orçamento. Só então o projeto é detalhado, e só depois a obra começa.\n\nQuem começa pelos números começa com direção.\n\n2027 é o ano da sua casa? Vamos conversar. Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "nota": "Falta você responder: Quando a Sife volta do recesso e o prazo de resposta das mensagens em janeiro. Validade: 15/01.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-e3/01.jpg",
+    "artes/post-e3/02.jpg",
+    "artes/post-e3/03.jpg",
+    "artes/post-e3/04.jpg",
+    "artes/post-e3/05.jpg",
+    "artes/post-e3/06.jpg",
+    "artes/post-e3/07.jpg",
+    "artes/post-e3/08.jpg",
+    "artes/post-e3/09.jpg"
+   ],
+   "capa": "artes/post-e3/capa.jpg"
+  },
+  {
+   "id": "post-6",
+   "data": "2027-01-07",
+   "titulo": "Crença 2: todo projeto precisa virar obra construída",
+   "tipo": "reels",
+   "quem": "sicella",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "O lote é só o começo da conta!\n\nAntes de qualquer decisão, você precisa saber se a casa que sonha cabe no orçamento que tem. É isso que o Estudo de Viabilidade Financeira responde, e é por ele que começamos.\n\nNa Sife, nós acreditamos que todo projeto precisa virar obra construída, e isso só acontece a partir de um bom planejamento. Planejar é cuidar do sonho antes de investir nele.\n\nSe você está nessa fase, talvez seja a hora de conversar. Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "roteiro": "Texto da capa: Na Sife, nós acreditamos que... todo projeto precisa virar obra construída. E isso começa com planejar bem.\n\nRoteiro (30 a 35 s):\n1. Gancho: \"Você já escolheu o lote? Antes de pagar por ele, faça uma conta comigo.\" ...\n\n2. \"O lote é só uma parte do que a casa custa. Ainda vêm o projeto, a aprovação, a obra e o acabamento....\"\n\n3. \"O Estudo de Viabilidade Financeira mostra se a casa que você sonha cabe no orçamento que você tem.\"\n\n4. [CONFIRMAR] \"Quando faz sentido, também ajudamos a avaliar o terreno antes da compra.\" \n\n5. Fecho: \"Na Sife, nós acreditamos QUE TODO PROJETO PRECISA VIRAR OBRA CONSTRUIDA, que construir bem começa com UM BOM PLANEJAMENTO. Se você está nessa fase, vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\"\n\nOrientações:\nTexto na tela\nA frase da crença, fixa no terço de cima.\n\nComo gravar\nEscritório, plano médio frontal, uniforme azul. Mesmo padrão visual da série.\n\nAtenção na fala\nSem prometer economia nem resultado. Falar em \"saber antes\", \"decidir com clareza\".\n\nPara confirmar\n[CONFIRMAR] Se a Sife ajuda a avaliar o terreno antes da compra (tópico 4). Se não, tirar o tópico.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    },
+    {
+     "versao": 2,
+     "quando": "17/12",
+     "quem": "Sícella",
+     "texto": "Ajustou o fecho do roteiro no deck (\"que todo projeto precisa virar obra construída\")."
+    }
+   ],
+   "slides": [
+    "artes/post-6/01.jpg"
+   ],
+   "capa": "artes/post-6/capa.jpg"
+  },
+  {
+   "id": "post-7",
+   "data": "2027-01-08",
+   "titulo": "Apartamento em Brasília",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Comprou um apartamento antigo no Plano Piloto ou em outra região de Brasília? Que escolha boa! Planta generosa, boa localização e espaço para deixar tudo do seu jeito.\n\nSó que, atrás das paredes, moram muitas perguntas: como estão a elétrica e a hidráulica, o que o prédio permite, quem faz o quê e quando, o que comprar primeiro e quem confere se ficou como foi combinado.\n\nExistem questões que não conseguimos resolver sozinhos, e coordenar uma reforma inteira é uma delas.\n\nPor aqui, planejamos todo o caminho em etapas, com zelo, e acompanhamos a execução da obra. O sonho é seu, a condução é nossa.\n\nEstá com um apartamento antigo em mente? Vamos conversar! Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-7/01.jpg",
+    "artes/post-7/02.jpg",
+    "artes/post-7/03.jpg",
+    "artes/post-7/04.jpg",
+    "artes/post-7/05.jpg",
+    "artes/post-7/06.jpg",
+    "artes/post-7/07.jpg",
+    "artes/post-7/08.jpg",
+    "artes/post-7/09.jpg",
+    "artes/post-7/10.jpg"
+   ],
+   "capa": "artes/post-7/capa.jpg"
+  },
+  {
+   "id": "post-8",
+   "data": "2027-01-11",
+   "titulo": "Para onde vai o dinheiro da sua obra?",
+   "tipo": "reels",
+   "quem": "sicella",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Para onde vai o dinheiro da sua obra?\n\nEle não se distribui por igual: poucos itens concentram a maior parte do investimento. No Estudo de Viabilidade Financeira, planejamos o orçamento pela curva ABC, que mostra o menor, o médio e o maior preço de cada item do projeto.\n\nAssim, as decisões de maior impacto no patrimônio da família são tomadas primeiro, com tempo e com clareza, antes de chegar ao canteiro de obra. Com todos os valores apresentados, você escolhe qual ambiente terá mais prioridade.\n\nEconomizar no que pesa pouco quase não altera a conta. Decidir bem o que pesa muito muda o resultado.\n\nQuer entender onde o orçamento do seu projeto vai se concentrar? Vamos conversar. Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "roteiro": "Texto da capa: Para onde vai o dinheiro da sua obra?\n\nRoteiro (35 a 45 s):\n1. Gancho: \"Você sabe para onde vai o dinheiro da sua obra?\"\n\n2. \"Ele não se espalha por igual. Poucos itens concentram a maior parte do valor.\"\n\n3. \"Por aqui, usamos uma ferramenta chamada EVF Estudo de Viabilidade Financeira: ela organiza o orçamento do maior ao menor preco.\n\n4. Exemplo real: \"Em um projeto nosso, o item que mais pesou foi [marcenaria posso falar sobre isso]. Foi ali que concentramos as decisões.\"\n\n5. Virada: \"Economizar no que pesa pouco quase não muda a conta. Decidir bem o que pesa muito muda tudo.\"  Dar Prioridade no item que tem mis prioridade te faz tomar uma melhor decisao financeira em seu projeto.\n\n6. Fecho: \"É assim que fazemos o projeto caber dentro do bolso dos nosso clientes.. Vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\"\n\nOrientações:\nTexto na tela\n\"Curva ABC\" / \"A: o que mais pesa\" / \"Decida bem o que pesa muito\".\n\nComo gravar\nEscritório, com a planilha ou um gráfico simples na tela do computador (sem valores visíveis e sem dado de cliente). Plano de ombro alternado com plano médio.\n\nAtenção na fala\nSem valores em R$, sem dado identificável de cliente, nenhum percentual inventado.\n\nPara confirmar\n[CONFIRMAR] O item real e a fase da obra. Sem o exemplo, tirar o tópico 4 e manter o resto.\n\nOKKKKKKKK",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    },
+    {
+     "versao": 2,
+     "quando": "17/12",
+     "quem": "Sícella",
+     "texto": "Roteiro: o exemplo real é a marcenaria (\"posso falar sobre isso\"). \"OKKKKKKKK\" nas orientações."
+    }
+   ],
+   "slides": [
+    "artes/post-8/01.jpg"
+   ],
+   "capa": "artes/post-8/capa.jpg"
+  },
+  {
+   "id": "post-9",
+   "data": "2027-01-12",
+   "titulo": "Diante de um investimento tão alto",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Quando se vai construir, o pensamento do \"quero economizar\" vem junto, e o projeto de arquitetura costuma ser o primeiro item deixado de lado.\n\nSó que é no projeto que o sonho se torna mais alcançável. Afinal, é ali que você define, junto conosco, todos os itens da sua casa nova ou da sua reforma.\n\nDeixar as escolhas para a obra é decidir sob a pressão do tempo e do material que já está no canteiro. Vai por mim: quase sempre o final dessa história não é bom.\n\nPor aqui, o planejamento vem muito antes do canteiro de obra: Estudo de Viabilidade Financeira, compatibilização e projeto executivo detalhado, para que cada real investido pela família seja respeitado.\n\nComeçar pelo projeto de arquitetura é a decisão certa. Não é gasto, é investimento no seu patrimônio.\n\nQuer saber se a sua obra cabe no seu orçamento? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-9/01.jpg",
+    "artes/post-9/02.jpg",
+    "artes/post-9/03.jpg",
+    "artes/post-9/04.jpg",
+    "artes/post-9/05.jpg",
+    "artes/post-9/06.jpg",
+    "artes/post-9/07.jpg",
+    "artes/post-9/08.jpg",
+    "artes/post-9/09.jpg"
+   ],
+   "capa": "artes/post-9/capa.jpg"
+  },
+  {
+   "id": "post-10",
+   "data": "2027-01-13",
+   "titulo": "Como é a sua segunda-feira?",
+   "tipo": "reels",
+   "quem": "sicella",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Como é a sua segunda-feira?\n\nParece uma pergunta simples, mas ela é capaz de mudar uma planta inteira! Quem acorda primeiro define o caminho da manhã. O lugar onde a família se reúne de verdade define o coração da casa. O canto do descanso define a luz e o silêncio.\n\nPor aqui, a maior parte da conversa é sobre a sua vida. O desenho vem depois, como consequência. Afinal, se não entendemos sobre pessoas, como poderemos projetar para elas?\n\nÉ assim que a neuroarquitetura entra no nosso trabalho: uma casa pensada a partir de quem viverá nela.\n\nQuer nos contar como é a sua? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "roteiro": "Texto da capa: Como é a sua segunda-feira?\n\nRoteiro (40 a 45 s):\n1. Gancho: \"Antes de desenhar a sua casa, eu pergunto como é a sua segunda-feira.\"\n\n2. Pergunta 1 (texto na tela): \"Quem acorda primeiro, e por onde passa?\" Isso muda o lugar da cozinha e o caminho da manhã.\n\n3. Pergunta 2: \"Onde a família se reúne de verdade?\" Nem sempre é na sala. Às vezes é na bancada da cozinha.\n\n4. Pergunta 3: \"Onde você descansa?\" Isso muda a luz, o som e o que fica longe da passagem.\n\n5. Virada: \"Nas nossas reuniões, a maior parte da conversa é sobre a vida da família. Se eu não entendo sobre pessoas, como poderei projetar para elas?\"\n\n6. Fecho: \"Isso é neuroarquitetura: a casa pensada a partir de quem vive nela. Vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\"\n\nOrientações:\nTexto na tela\nAs três perguntas, uma por vez.\nComo gravar\nMesa, com croqui ou planta à mão, desenhando enquanto fala. Cada pergunta vira um corte.\nAtenção na fala\nSem prometer saúde, bem-estar ou cura. Dizer \"pensada a partir da rotina\".\n\nMARI, VOU PASSAR DOS REELS, ENTENDO QUE VC DEU SO A BASE E NA HORA EU FALO COM O CONTEXTO QUE TROUXE",
+   "nota": "Roteiro prévio é só a base: mande o roteiro oficial em áudio, do seu jeito.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    },
+    {
+     "versao": 2,
+     "quando": "17/12",
+     "quem": "Sícella",
+     "texto": "\"Mari, vou passar dos reels: entendo que você deu só a base e na hora eu falo com o contexto que trouxe.\""
+    }
+   ],
+   "slides": [
+    "artes/post-10/01.jpg"
+   ],
+   "capa": "artes/post-10/capa.jpg"
+  },
+  {
+   "id": "post-11",
+   "data": "2027-01-14",
+   "titulo": "Neuroarquitetura é ciência aplicada ao morar",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Sabe aquele lugar que parece abraçar a gente? Não é por acaso!\n\nNeuroarquitetura é a neurociência aplicada aos ambientes: entender como nos comportamos dentro de um lugar e levar esse conhecimento para o projeto. Luz, circulação, ruído, cores e materiais, sempre a partir do dia a dia de quem vai morar.\n\nEla não define o estilo da sua casa. Ela dá razão a cada escolha, para que a casa se adapte a você, e não o contrário.\n\nPor aqui, ela entra desde a primeira conversa, quando perguntamos, por exemplo, como é a sua segunda-feira e a sua rotina.\n\nQuer uma casa pensada a partir da sua rotina e da sua vida? Vamos conversar. Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "nota": "Falta você responder: A definição do card 2 e a lista do card 3, com as palavras que ela usa.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-11/01.jpg",
+    "artes/post-11/02.jpg",
+    "artes/post-11/03.jpg",
+    "artes/post-11/04.jpg",
+    "artes/post-11/05.jpg",
+    "artes/post-11/06.jpg",
+    "artes/post-11/07.jpg",
+    "artes/post-11/08.jpg"
+   ],
+   "capa": "artes/post-11/capa.jpg"
+  },
+  {
+   "id": "post-12",
+   "data": "2027-01-15",
+   "titulo": "Crença 4: o briefing é a essência",
+   "tipo": "reels",
+   "quem": "sicella",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Se a casa ficar com a cara da arquiteta, algo se perdeu no caminho!\n\nPor aqui, o briefing tem nome: exposição dos sonhos. É assim que chamamos a primeira conversa antes do processo criativo: o encontro em que você conta, com detalhes, como vive, do que gosta, aquilo de que não abre mão e qual é a prioridade no seu projeto. A partir dele, desenhamos como coautores, e a assinatura do conceito é sempre da família.\n\nQuando sugerimos outro caminho, apresentamos as vantagens e as desvantagens, mas a decisão continua com você.\n\nNa Sife, nós acreditamos que essa conversa, o briefing, é a essência. Se fez sentido, vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "roteiro": "Texto da capa: Na Sife, nós acreditamos que... o briefing é a essência. (OK)\n\nRoteiro (30 s):\n1. Gancho: \"Se a casa ficar com a minha cara, eu errei!\" EU QUERO QUE VOCÊ SE LEMBRE DE MIM, MAS EU NAO QUERO QUE A SUA CASA TENHA A MINHA PERSONALIDADE.\n\n2. \"Por aqui, o briefing tem nome: exposição dos sonhos. É quando a família conta a rotina, do que gosta e aquilo de que não abre mão.\"\n\n3. \"Eu sou coautora. Quem assina o estilo é a família.\"\n\n4. \"Quando eu sugiro um caminho diferente, explico o porquê, com vantagens e desvantagens. E quem decide é você.\"\n\n5. Fecho: \"Na Sife, nós acreditamos que o briefing é a essência. Quer uma casa com a sua cara? Vamos conversar. Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\"\n\nOrientações:\nTexto na tela\nA frase da crença, fixa no terço de cima.\nComo gravar\nEscritório, plano médio, 1 corte de detalhe nas anotações de um briefing (sem dado de cliente visível).\nAtenção na fala\nNão criticar quem trabalha de outro jeito.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    },
+    {
+     "versao": 2,
+     "quando": "17/12",
+     "quem": "Sícella",
+     "texto": "Capa \"(OK)\". Gancho: \"Eu quero que você se lembre de mim, mas eu não quero que a sua casa tenha a minha personalidade.\""
+    }
+   ],
+   "slides": [
+    "artes/post-12/01.jpg"
+   ],
+   "capa": "artes/post-12/capa.jpg"
+  },
+  {
+   "id": "post-13",
+   "data": "2027-01-18",
+   "titulo": "O que a Sife assume e planeja por você",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Para quem tem uma vida com muitas demandas, o recurso mais escasso nem sempre é o dinheiro. Muitas vezes, é o tempo!\n\nAssumimos a parte que mais consome a família: planejar as etapas, garantir a harmonia entre os projetos, explicar cada escolha antes de pedir uma decisão e conduzir a obra.\n\nCom você fica o que realmente importa: decidir, com clareza e segurança.\n\nDo início ao fim, é assim que cuidamos de cada cliente. Confie a sua obra a quem tem o planejamento completo. Vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "nota": "Falta você responder: Quem coordena fornecedores e compras de fato (o card 4 fala em \"harmonia entre os projetos e fornecedores\").",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-13/01.jpg",
+    "artes/post-13/02.jpg",
+    "artes/post-13/03.jpg",
+    "artes/post-13/04.jpg",
+    "artes/post-13/05.jpg",
+    "artes/post-13/06.jpg",
+    "artes/post-13/07.jpg",
+    "artes/post-13/08.jpg",
+    "artes/post-13/09.jpg"
+   ],
+   "capa": "artes/post-13/capa.jpg"
+  },
+  {
+   "id": "post-14",
+   "data": "2027-01-19",
+   "titulo": "Crença 3: sofisticação é investir com critério",
+   "tipo": "reels",
+   "quem": "sicella",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Sofisticação é investir com critério!\n\nUma casa bem pensada reflete a conquista de quem mora nela, com design, bem-estar e viabilidade. O detalhe que faz diferença permanece. O que não é prioridade fica de fora.\n\nRespeitar o patrimônio da família também é sinônimo de sofisticação.\n\nNa Sife, nós acreditamos nisso. Se você também pensa assim, vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "roteiro": "Texto da capa: Na Sife, nós acreditamos que... a sofisticação é investir com critério.\n\nRoteiro (30 s):\n1. Gancho: \"Sofisticação é gastar certo. E gastar certo nem sempre é gastar mais.\"\n\n2. \"Uma casa sofisticada é a que reflete a conquista da família, com estética, propósito e planejamento.\"\n\n3. \"O detalhe certo, no lugar certo, dentro do orçamento que você tem.\"\n\n4. Virada: \"Desperdício nunca foi sinônimo de elegância.\"\n\n5. Fecho: \"Na Sife, nós acreditamos nisso. Vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\"\n\nOrientações:\nTexto na tela\nA frase da crença, fixa no terço de cima.\nComo gravar\nEscritório ou um detalhe de projeto liberado (marcenaria, encontro de materiais). Planos de detalhe intercalados com a fala.\nAtenção na fala\nSem apontar mobiliário, marca ou colega.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-14/01.jpg"
+   ],
+   "capa": "artes/post-14/capa.jpg"
+  },
+  {
+   "id": "post-15",
+   "data": "2027-01-20",
+   "titulo": "Como se fosse a nossa",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Quando uma família nos confia a sua casa, confia também o sonho, o tempo e o investimento de anos de trabalho. Nós sabemos o tamanho disso!\n\nProjetamos como se fosse a nossa: respeitando o orçamento que você tem, fazendo o que dissemos, pensando na rotina e no desenvolvimento dos seus filhos e explicando cada escolha.\n\nUma das nossas premissas é esta: trabalho bem feito é uma forma de servir. Servir por meio de uma boa arquitetura.\n\nQuer esse cuidado para a sua casa? Vamos conversar. Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-15/01.jpg",
+    "artes/post-15/02.jpg",
+    "artes/post-15/03.jpg",
+    "artes/post-15/04.jpg",
+    "artes/post-15/05.jpg",
+    "artes/post-15/06.jpg",
+    "artes/post-15/07.jpg",
+    "artes/post-15/08.jpg"
+   ],
+   "capa": "artes/post-15/capa.jpg"
+  },
+  {
+   "id": "post-16",
+   "data": "2027-01-21",
+   "titulo": "Crença 6: a arquitetura precisa ser bem conduzida",
+   "tipo": "reels",
+   "quem": "sicella",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Um bom projeto, quando mal conduzido, transforma a obra em desgaste.\n\nPor aqui, transformamos um processo complexo em uma jornada organizada, clara, segura e leve, com etapas definidas, checklists e a mesma equipe do início ao fim. (Sim, nós achamos muito chique planejar!)\n\nNa Sife, nós acreditamos que a arquitetura precisa ser bem conduzida: clareza antes de qualquer iniciativa e tranquilidade durante todo o processo.\n\nSe este post fez sentido, talvez seja a hora de conversar. Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "roteiro": "Texto da capa: Na Sife, nós acreditamos que... a arquitetura precisa ser bem conduzida.\n\nRoteiro (30 a 35 s):\n1. Gancho: \"Um bom projeto mal conduzido vira uma obra cansativa.\"\n\n2. \"Por aqui, transformamos processos complexos em jornadas organizadas, claras, seguras e leves.\"\n\n3. Detalhe seu: \"Eu acho muito chique planejar! Checklist, etapa, prazo. É o meu jeito de cuidar de quem confia em nós.\"\n\n4. \"Quem projeta é quem conduz, do início ao fim.\"\n\n5. Fecho: \"Na Sife, nós acreditamos que a arquitetura precisa ser bem conduzida. Vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\"\n\nOrientações:\nTexto na tela\nA frase da crença, fixa no terço de cima.\nComo gravar\nEscritório, com um checklist ou o quadro de etapas ao fundo. Plano médio e 1 detalhe da mão riscando um item.\nAtenção na fala\nDizer \"gerir\", \"acompanhar\", \"conduzir\".",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-16/01.jpg"
+   ],
+   "capa": "artes/post-16/capa.jpg"
+  },
+  {
+   "id": "post-17",
+   "data": "2027-01-22",
+   "titulo": "Quem assina o seu projeto?",
+   "tipo": "reels",
+   "quem": "sicella",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Quem assina o seu projeto?\n\nTodo projeto precisa de alguém que responda tecnicamente por ele. Antes de aceitar um, pergunte quem é o responsável técnico de cada disciplina e se essa responsabilidade foi registrada no conselho profissional: o RRT, no CAU, ou a ART, no CREA.\n\nÉ um cuidado com o seu patrimônio e com a sua família.\n\nPor aqui, cada projeto tem quem assina e quem responde por ele. Ficou com alguma dúvida? Vamos conversar. Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "roteiro": "Texto da capa: Quem assina o seu projeto?\n\nRoteiro (40 a 45 s):\n1. Gancho: \"Uma família chegou até nós com os projetos complementares prontos. E nenhum tinha responsável técnico.\"\n\n2. \"Não importa quem fez. Importa o que você pode perguntar para isso não acontecer com você.\"\n\n3. Pergunta 1: \"Quem é o profissional responsável por cada projeto: arquitetura, estrutura, elétrica, hidráulica?\"\n\n4. Pergunta 2: \"Esse profissional registrou a responsabilidade técnica? No CAU é o RRT. No CREA é a ART.\"\n\n5. Virada: \"Projeto sem responsável é um desenho sem ninguém para responder por ele.\"\n\n6. Fecho: \"Por aqui, cada projeto tem quem assina e quem responde. Vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\"\n\nOrientações:\nTexto na tela\n\"Quem é o responsável?\" / \"RRT (CAU) ou ART (CREA)\".\nComo gravar\nEscritório, plano médio. Nenhum documento, nome, endereço ou projeto do caso aparece.\nAtenção na fala\nNÃO identificar o profissional, a família nem a obra. O post ensina a perguntar, não aponta culpado.\nPara confirmar\n[CONFIRMAR] Se você quer abrir com o caso (tópico 1) ou só com a pergunta; e se é a Sife que contrata ou coordena os complementares.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-17/01.jpg"
+   ],
+   "capa": "artes/post-17/capa.jpg"
+  },
+  {
+   "id": "post-19",
+   "data": "2027-01-26",
+   "titulo": "Crença 7: a IA ajuda, mas não resolve",
+   "tipo": "reels",
+   "quem": "sicella",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "A inteligência artificial desenha uma casa em segundos. Mas ela não sabe como é a sua segunda-feira!\n\nPor aqui, a tecnologia nos ajuda a ganhar tempo. O que não se delega é a responsabilidade pelo projeto: a responsabilidade técnica, a compatibilização, o que a legislação permite construir e, sobretudo, a escuta de quem vai morar.\n\nSe não entendemos sobre pessoas, como poderemos projetar para elas?\n\nNa Sife, nós acreditamos que a IA ajuda, mas não resolve. Vamos conversar sobre a sua casa? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "roteiro": "Texto da capa: Na Sife, nós acreditamos que... a IA não resolve.\n\nRoteiro (30 a 35 s):\n1. Gancho: \"A inteligência artificial desenha uma casa em segundos. Mas ela não sabe como é a sua segunda-feira.\"\n\n2. \"Ela nos ajuda a ganhar tempo em várias tarefas, e nós a usamos.\"\n\n3. \"Mas tem coisas que continuam com quem assina: a responsabilidade técnica, a compatibilização com os outros projetos e o que a cidade permite construir.\"\n\n4. Virada: \"E tem a escuta. Nenhuma ferramenta passa cinquenta minutos ouvindo a vida da sua família.\"\n\n5. Fecho: \"Na Sife, nós acreditamos que a IA ajuda, mas não resolve. Vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\"\n\nOrientações:\nTexto na tela\nA frase da crença, fixa no terço de cima.\nComo gravar\nEscritório, com o computador ao lado. Tom tranquilo, sem atacar a ferramenta.\nAtenção na fala\nSem atacar ferramenta nem colega que use IA.\nPara confirmar\n[CONFIRMAR] Se a Sife usa alguma ferramenta de IA no dia a dia (o tópico 2 diz que sim). A capa no Canva está \"a IA não resolve\": prefere assim ou \"a IA ajuda, mas não resolve\"?",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-19/01.jpg"
+   ],
+   "capa": "artes/post-19/capa.jpg"
+  },
+  {
+   "id": "post-21",
+   "data": "2027-01-27",
+   "titulo": "Crença 5: a casa e o legado",
+   "tipo": "reels",
+   "quem": "sicella",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "O prazer de viver a vida que você tem também se chama arquitetura.\n\nA vida de hoje: o café da manhã, a volta da escola, a conversa na cozinha, o descanso ao fim do dia. A casa participa de cada um desses momentos.\nCom o tempo, ela se torna legado: a casa para onde os filhos voltam e onde os netos chegam correndo.\n\nNa Sife, nós acreditamos que a casa influencia a rotina, o bem-estar e o legado da família. Por isso escutamos antes de desenhar. Vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "roteiro": "Texto da capa: Na Sife, nós acreditamos que... a casa influencia a rotina, o bem-estar e o legado da família.\n\nRoteiro (30 a 40 s):\n1. Gancho: \"O prazer de viver a vida que você tem também se chama arquitetura.\"\n\n2. \"A vida de hoje: a terça-feira comum, o café da manhã, a volta da escola.\"\n\n3. \"A casa participa de tudo isso. Da rotina, do descanso, das conversas.\"\n\n4. \"E um dia ela vira a casa onde os netos vão chegar correndo.\"\n\n5. Fecho: \"Na Sife, nós acreditamos que a casa influencia a rotina, o bem-estar e o legado da família. Vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\"\n\nOrientações:\nTexto na tela\nA frase da crença, fixa no terço de cima.\nComo gravar\nPlano mais calmo que os outros da série. Fala no escritório intercalada com takes de casa liberada (mesa posta, luz da manhã), sem pessoas identificáveis. Música instrumental baixa.\nAtenção na fala\n\"Influencia\" e \"participa\", nunca promessa de bem-estar ou saúde. Gratidão e legado ficam no subtexto.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-21/01.jpg"
+   ],
+   "capa": "artes/post-21/capa.jpg"
+  },
+  {
+   "id": "post-22",
+   "data": "2027-01-28",
+   "titulo": "Perguntas antes de fechar a sua obra",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Comparar propostas é natural. O difícil é saber o que avaliar em cada uma!\n\nAntes de fechar a sua obra, pergunte a qualquer profissional: o que está incluso, quem é o responsável técnico de cada projeto, como o orçamento é planejado antes de começar, quem acompanha a obra e como será o atendimento.\n\nUma boa proposta responde a todas essas perguntas, com clareza.\n\nSalve este post para a hora da decisão. E, se quiser fazer essas perguntas para nós, fique à vontade! Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "nota": "Falta você responder: Card 9: se todas essas respostas fazem parte da proposta da Sife.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-22/01.jpg",
+    "artes/post-22/02.jpg",
+    "artes/post-22/03.jpg",
+    "artes/post-22/04.jpg",
+    "artes/post-22/05.jpg",
+    "artes/post-22/06.jpg",
+    "artes/post-22/07.jpg",
+    "artes/post-22/08.jpg",
+    "artes/post-22/09.jpg",
+    "artes/post-22/10.jpg"
+   ],
+   "capa": "artes/post-22/capa.jpg"
+  },
+  {
+   "id": "post-24",
+   "data": "2027-02-01",
+   "titulo": "Quer investir no seu apartamento?",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Investir no seu apartamento é uma decisão sua. E decidir sozinha traz liberdade e, também, muitas perguntas!\n\nAntes de chamar alguém, vale responder a cinco: para quê, quanto no total, em quanto tempo, quanto você quer se envolver e quem vai conduzir.\n\nPor aqui, a primeira conversa começa por essas respostas. A partir delas, planejamos o caminho e conduzimos cada etapa, enquanto você decide com tranquilidade.\n\nRespondeu pelo menos duas? Então já podemos conversar. Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-24/01.jpg",
+    "artes/post-24/02.jpg",
+    "artes/post-24/03.jpg",
+    "artes/post-24/04.jpg",
+    "artes/post-24/05.jpg",
+    "artes/post-24/06.jpg",
+    "artes/post-24/07.jpg",
+    "artes/post-24/08.jpg",
+    "artes/post-24/09.jpg"
+   ],
+   "capa": "artes/post-24/capa.jpg"
+  },
+  {
+   "id": "post-n1",
+   "data": "2027-01-25",
+   "titulo": "TDAH e a casa",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "A casa não trata o TDAH, mas pode facilitar a rotina.\n\nUm lugar fixo para a chave e a mochila. Menos objetos à vista onde se precisa de foco. Uma mesa fora do caminho da casa. Luz adequada a cada tarefa. Um caminho livre para as manhãs.\n\nSão decisões de projeto, pensadas a partir de como cada pessoa vive. Por isso, por aqui, a primeira conversa é sobre a rotina, e só depois sobre estilo.\nO tratamento cabe aos profissionais de saúde. A nossa parte é o ambiente, e cuidamos dela com zelo.\n\nQuer uma casa pensada para a rotina real da sua família? Vamos conversar. Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "nota": "Falta você responder: Se você já atendeu esse tipo de demanda e se concorda com cada item dos cards 3 a 7.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-n1/01.jpg",
+    "artes/post-n1/02.jpg",
+    "artes/post-n1/03.jpg",
+    "artes/post-n1/04.jpg",
+    "artes/post-n1/05.jpg",
+    "artes/post-n1/06.jpg",
+    "artes/post-n1/07.jpg",
+    "artes/post-n1/08.jpg",
+    "artes/post-n1/09.jpg"
+   ],
+   "capa": "artes/post-n1/capa.jpg"
+  },
+  {
+   "id": "post-n2",
+   "data": "2027-01-29",
+   "titulo": "Trabalho bem feito também é servir",
+   "tipo": "reels",
+   "quem": "sicella",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Por que cuidamos de cada detalhe?\n\nPorque, para nós, trabalho bem feito é uma forma de servir. Revisar duas vezes, organizar cada etapa, visitar a obra, explicar cada escolha: é assim que honramos a confiança de quem nos entrega a sua casa.\n\nQuando entendemos a importância do nosso ofício, tudo fica mais claro.\nSe este post fez sentido, talvez seja a hora de conversar. Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "roteiro": "Texto da capa: Por que nós cuidamos de cada detalhe.\n\nRoteiro (30 a 40 s):\n1. Gancho: \"Tem gente que me pergunta por que eu reviso tanto. A resposta é simples.\"\n\n2. \"Para mim, o trabalho é mais do que aquilo que eu entrego. É um caminho. É onde eu escolho ser melhor todo dia.\"\n\n3. \"Quando uma família confia a casa dela a nós, cada detalhe bem feito é uma forma de servir essa família.\"\n\n4. \"O checklist, a dupla checagem, a visita à obra: tudo isso é cuidado.\"\n\n5. Fecho: \"Trabalho bem feito é uma forma de servir. Vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\"\n\nOrientações:\nTexto na tela\n\"Trabalho bem feito é uma forma de servir.\"\nComo gravar\nEscritório, mesa com croqui e checklist, luz natural. Tom de conversa, não de manifesto.\nAtenção na fala\nFé no subtexto, sem palavra religiosa no perfil do escritório.\nPara confirmar\n[CONFIRMAR] Se você se reconhece no tópico 2 e topa o tema no feed da Sife.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-n2/01.jpg"
+   ],
+   "capa": "artes/post-n2/capa.jpg"
+  }
+ ],
+ "standby": [
+  {
+   "id": "post-18",
+   "titulo": "O pedido da família, a ideia, o resultado",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "A família nos pediu [CONFIRMAR]. Antes de qualquer desenho, escutamos a rotina.\n\nNeste projeto, três decisões fizeram a diferença: [decisão 1], [decisão 2] e [decisão 3]. Nenhuma delas veio de uma imagem salva. Todas nasceram da forma como essa família vive.\n\nPor aqui, cada escolha tem uma razão, e a razão é a família.\n\nQuer um projeto pensado assim para a sua casa? Vamos conversar. Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "nota": "Falta você responder: Depende de autorização do cliente. Os trechos são preenchidos por você. Autorização escrita do cliente para usar o render ou a isométrica da cozinha, e os trechos em aberto. Sem autorização até a semana 3, entra o N1 (TDAH e a casa) no lugar.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-18/01.jpg",
+    "artes/post-18/02.jpg",
+    "artes/post-18/03.jpg",
+    "artes/post-18/04.jpg",
+    "artes/post-18/05.jpg",
+    "artes/post-18/06.jpg",
+    "artes/post-18/07.jpg",
+    "artes/post-18/08.jpg",
+    "artes/post-18/09.jpg"
+   ],
+   "capa": "artes/post-18/capa.jpg"
+  },
+  {
+   "id": "post-23",
+   "titulo": "O que eu observo em um showroom",
+   "tipo": "reels",
+   "quem": "sicella",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Em um showroom, tudo é bonito!\n\nNas nossas visitas, porém, o olhar vai além: como o material envelhece, quanta manutenção ele pede, se combina com a rotina de quem vai morar e se chega a tempo para a obra.\n\nA beleza importa, e muito. Mas o material também precisa funcionar na sua casa e caber no seu orçamento.\n\nQuer escolher com esse cuidado? Vamos conversar. Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
+   "roteiro": "Texto da capa: O que eu observo em um showroom.\n\nRoteiro (35 a 45 s):\n1. Gancho: \"Num showroom de uma loja, tudo é bonito! O que eu observo é outra coisa.\"\n2. Ponto 1: \"Como o material envelhece. Bonito hoje e daqui a dez anos?\"\n3. Ponto 2: \"A manutenção. Quem vai limpar, quanto cuidado pede, se combina com a rotina da família.\"\n4. Ponto 3: \"Se combina com quem mora: criança pequena, pet, quem cozinha todo dia.\"\n5. Ponto 4: \"O prazo de entrega. Material lindo que chega depois da obra atrasa tudo.\"\n6. Fecho: \"A beleza importa, mas precisa funcionar na sua casa. Vamos conversar? Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\"\n\nOrientações:\nTexto na tela\nOs quatro pontos, um por vez.\nComo gravar\nNo showroom, câmera na mão, detalhes de texturas sem logotipo, nome de marca ou preço visível. Sem a visita: croqui com voz em off.\nAtenção na fala\nAutorização do local. Sem indicar marca nem receber vantagem por indicação.\nPara confirmar\n[CONFIRMAR] A visita ao showroom e a autorização do local. Sem a visita até a semana 4, entra o N2 no lugar.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    }
+   ],
+   "slides": [
+    "artes/post-23/01.jpg"
+   ],
+   "capa": "artes/post-23/capa.jpg"
+  }
+ ],
+ "no_ar": [
+  {
+   "link": "https://www.instagram.com/sife.arquitetura/p/Ddbxv5zBGz3/",
+   "tipo": "carrossel",
+   "fixado": true,
+   "capa": "artes/no-ar/01.jpg"
+  },
+  {
+   "link": "https://www.instagram.com/sife.arquitetura/p/DUEBhl6EWr-/",
+   "tipo": "carrossel",
+   "fixado": true,
+   "capa": "artes/no-ar/02.jpg"
+  },
+  {
+   "link": "https://www.instagram.com/sife.arquitetura/p/DPAAl9JEmOG/",
+   "tipo": "carrossel",
+   "fixado": true,
+   "capa": "artes/no-ar/03.jpg"
+  },
+  {
+   "link": "https://www.instagram.com/aline.abdalla/reel/DgIrk74sbKD/",
+   "tipo": "reels",
+   "fixado": false,
+   "capa": "artes/no-ar/04.jpg"
+  },
+  {
+   "link": "https://www.instagram.com/sicellafernandes/p/DcHxJHuCWnk/",
+   "tipo": "carrossel",
+   "fixado": false,
+   "capa": "artes/no-ar/05.jpg"
+  },
+  {
+   "link": "https://www.instagram.com/sicellafernandes/p/DblR0rcjuly/",
+   "tipo": "carrossel",
+   "fixado": false,
+   "capa": "artes/no-ar/06.jpg"
+  },
+  {
+   "link": "https://www.instagram.com/sicellafernandes/reel/DbdKXsxx8lP/",
+   "tipo": "reels",
+   "fixado": false,
+   "capa": "artes/no-ar/07.jpg"
+  },
+  {
+   "link": "https://www.instagram.com/sicellafernandes/p/DbSAZsWDYo0/",
+   "tipo": "carrossel",
+   "fixado": false,
+   "capa": "artes/no-ar/08.jpg"
+  },
+  {
+   "link": "https://www.instagram.com/sicellafernandes/reel/DbKBMsGNg3k/",
+   "tipo": "reels",
+   "fixado": false,
+   "capa": "artes/no-ar/09.jpg"
+  },
+  {
+   "link": "https://www.instagram.com/sicellafernandes/p/DZAsgukiSf1/",
+   "tipo": "carrossel",
+   "fixado": false,
+   "capa": "artes/no-ar/10.jpg"
+  },
+  {
+   "link": "https://www.instagram.com/sicellafernandes/reel/DY5g4FypxvX/",
+   "tipo": "reels",
+   "fixado": false,
+   "capa": "artes/no-ar/11.jpg"
+  },
+  {
+   "link": "https://www.instagram.com/sife.arquitetura/reel/DY23pwShYWx/",
+   "tipo": "reels",
+   "fixado": false,
+   "capa": "artes/no-ar/12.jpg"
+  }
+ ],
+ "respostas": []
+}
