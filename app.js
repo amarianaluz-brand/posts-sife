@@ -119,7 +119,7 @@ function montarDestaques() {
 function quadroPost(p) {
   const st = statusDe(p);
   const ag = agendaDe(p), mudou = ag && (ag.tipo === 'data' || ag.tipo === 'puxar');
-  const rotulo = ehDestaque(p) ? 'destaque · ' + p.nome : (dataDe(p) ? (mudou ? '→ ' : '') + dataCurta(dataDe(p)) + ' ' : '') + (p.tipo === 'reels' && p.quem === 'mari' ? 'reels Mari' : QUEM[p.quem]);
+  const rotulo = ehDestaque(p) ? 'destaque · ' + p.nome : (p.fixado ? '📌 ' : '') + (dataDe(p) ? (mudou ? '→ ' : '') + dataCurta(dataDe(p)) + ' ' : '') + (p.tipo === 'reels' && p.quem === 'mari' ? 'reels Mari' : QUEM[p.quem]);
   const aqui = p.link ? { class: 'quadro', href: p.link, target: '_blank', rel: 'noopener' } : { class: 'quadro', onclick: () => abrir(p.id) };
   return el(p.link ? 'a' : 'button', { ...aqui, 'aria-label': p.titulo + ', ' + NOMES[st] },
     el('img', { src: p.capa, alt: '', loading: 'lazy' }),
@@ -138,7 +138,9 @@ function montarGrade() {
   if (aba === 'chat') {
     legenda = false; itens = chatView();
   } else if (aba === 'feed') {
-    itens = [...D.no_ar.filter((n) => n.fixado).map(quadroNoAr), ...todos().filter((p) => lugarDe(p) === 'feed' && dataDe(p)).sort((x, y) => dataDe(y).localeCompare(dataDe(x))).map(quadroPost), ...D.no_ar.filter((n) => !n.fixado).map(quadroNoAr)];
+    const noFeed = todos().filter((p) => lugarDe(p) === 'feed' && dataDe(p));  /* posts com 'fixado' (1, 2, 3) vão para o topo, como no Instagram */
+    itens = [...noFeed.filter((p) => p.fixado).sort((x, y) => x.fixado - y.fixado).map(quadroPost), ...D.no_ar.filter((n) => n.fixado).map(quadroNoAr),
+      ...noFeed.filter((p) => !p.fixado).sort((x, y) => dataDe(y).localeCompare(dataDe(x))).map(quadroPost), ...D.no_ar.filter((n) => !n.fixado).map(quadroNoAr)];
   } else if (aba === 'aprovar') {
     itens = pendentes().map(quadroPost);
     if (!itens.length) itens = [el('p', { class: 'vazio' }, 'Tudo aprovado por aqui. Obrigada!')];

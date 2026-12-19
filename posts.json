@@ -234,6 +234,7 @@
      "texto": "Aprovou a Semana 1."
     }
    ],
+   "fixado": 3,
    "slides": [
     "artes/post-2/01.jpg",
     "artes/post-2/02.jpg",
@@ -346,6 +347,7 @@
      "texto": "Aprovou a Semana 1."
     }
    ],
+   "fixado": 1,
    "slides": [
     "artes/post-5/01.jpg",
     "artes/post-5/02.jpg",
@@ -394,6 +396,7 @@
      "texto": "\"Mari, vamos trocar essa foto por uma minha de 2024, com o cabelo pra trás? Quero impacto. Acho o meu sorriso muito ruim nessa.\" Card 5: colocou a frase entre aspas. Card 7: \"Eu acho muito elegante planejar!\"."
     }
    ],
+   "fixado": 2,
    "slides": [
     "artes/post-20/01.jpg",
     "artes/post-20/02.jpg",
@@ -1195,19 +1198,19 @@
   {
    "link": "https://www.instagram.com/sife.arquitetura/p/Ddbxv5zBGz3/",
    "tipo": "carrossel",
-   "fixado": true,
+   "fixado": false,
    "capa": "artes/no-ar/01.jpg"
   },
   {
    "link": "https://www.instagram.com/sife.arquitetura/p/DUEBhl6EWr-/",
    "tipo": "carrossel",
-   "fixado": true,
+   "fixado": false,
    "capa": "artes/no-ar/02.jpg"
   },
   {
    "link": "https://www.instagram.com/sife.arquitetura/p/DPAAl9JEmOG/",
    "tipo": "carrossel",
-   "fixado": true,
+   "fixado": false,
    "capa": "artes/no-ar/03.jpg"
   },
   {
