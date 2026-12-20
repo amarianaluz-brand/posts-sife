@@ -382,10 +382,14 @@ function chatView() {
       ...linkar(a.texto), a.audio ? el('div', {}, '🎙 áudio de ' + a.audio + ' s') : null,
       el('span', { class: 'quando' }, a.quando, minha && !l.fixa ? [' · ', el('a', { href: '#', class: 'link-desfazer', onclick: (e) => { e.preventDefault(); desfazer(a); } }, 'apagar')] : null, tique ? [' ', tique] : null));
   });
+  let esperando = false;
   for (let i = msgs.length - 1; i >= 0; i--) {
     const l = linhas[i], tr = transcricaoDe(l.a);
-    if (tr) msgs.splice(i + 1, 0, el('div', { class: 'bolha transcricao ' + (souEu(l.quem) ? 'eu' : 'outro') }, el('div', { class: 'sobre' }, '📝 Transcrição do áudio'), tr));
+    const lado = souEu(l.quem) ? 'eu' : 'outro';
+    if (tr) msgs.splice(i + 1, 0, el('div', { class: 'bolha transcricao ' + lado }, el('div', { class: 'sobre' }, '📝 Transcrição do áudio'), tr));
+    else if (l.a.audio && ENVIO_URL && Date.now() - l.t < 3 * 60000) { esperando = true; msgs.splice(i + 1, 0, el('div', { class: 'bolha transcricao ' + lado }, '📝 transcrevendo…')); }
   }
+  clearTimeout(chatView.t); if (esperando) chatView.t = setTimeout(carregarRemotas, 5000);
   if (!msgs.length) msgs.push(el('p', { class: 'chat-vazio' }, 'Nenhuma mensagem ainda.'));
   const opcoes = [...todos().filter((p) => lugarDe(p) === 'feed').sort((x, y) => (dataDe(x) || '').localeCompare(dataDe(y) || '')), ...destaques()];
   const comp = el('div', { class: 'composer' },
