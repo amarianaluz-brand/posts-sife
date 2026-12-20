@@ -416,52 +416,6 @@
    "capa": "artes/post-20/capa.jpg?v=202612201603"
   },
   {
-   "id": "post-e1",
-   "data": "2026-12-24",
-   "titulo": "Natal: ideia de stories",
-   "tipo": "stories",
-   "quem": "sicella",
-   "status": "planejado",
-   "versao": 3,
-   "roteiro": "Story 1 · Foto: o presépio da sua casa, de perto, com luz baixa.\n\"Há mais de dois mil anos, uma família procurava um lugar para receber quem ia chegar.\"\n\nStory 2 · Foto: um detalhe da manjedoura.\n\"Não havia lugar para eles na hospedaria. E foi numa manjedoura simples que o Natal aconteceu.\" (Lucas 2,7)\n\nStory 3 · Foto: a sua mesa posta ou a família reunida.\n\"Desde então, o Natal nos lembra que uma casa se mede pelo lugar que ela tem para quem chega.\"\n\nStory 4 · Foto: um projeto da Sife (sala de jantar ou cozinha integrada).\n\"É isso que buscamos em cada projeto: uma mesa que se estende, uma cozinha para quem quer ajudar e um canto para descansar.\"\n\nStory 5 · Foto: você, a sua família ou a equipe.\n\"Que neste Natal a sua casa tenha lugar para todos que você ama. E que Jesus esteja no centro dela.\"\n\nStory 6 · Foto: a árvore, uma vela acesa ou o logo da Sife.\n\"Feliz Natal! Com carinho, Sícella e toda a equipe Sife.\"",
-   "nota": "Ideia para os seus stories de Natal, sem arte pronta: você escolhe as fotos e posta do seu jeito, como já costuma fazer. A ideia é ligar a manjedoura, onde Jesus foi recebido, à casa pensada para a família: uma casa que tem lugar para todos. Sugestão de data: 24/12. Arraste para ver cada story, com o texto e a foto que combina.",
-   "historico": [
-    {
-     "versao": 1,
-     "quando": "26/11",
-     "quem": "Mari",
-     "texto": "Primeira rodada de aprovação (deck de 26/11)."
-    },
-    {
-     "versao": 2,
-     "quando": "11/12",
-     "quem": "Mari",
-     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
-    },
-    {
-     "versao": 2,
-     "quando": "17/12",
-     "quem": "Sícella",
-     "texto": "\"É possível fazer outro post?\" No WhatsApp: \"a do Natal, pode ser outro formato?\""
-    },
-    {
-     "versao": 3,
-     "quando": "20/12",
-     "quem": "Mari",
-     "texto": "Em vez de post pronto, uma ideia de stories de Natal para você fazer com as suas fotos."
-    }
-   ],
-   "slides": [
-    "artes/post-e1/01.jpg?v=202612201603",
-    "artes/post-e1/02.jpg?v=202612201603",
-    "artes/post-e1/03.jpg?v=202612201603",
-    "artes/post-e1/04.jpg?v=202612201603",
-    "artes/post-e1/05.jpg?v=202612201603",
-    "artes/post-e1/06.jpg?v=202612201603"
-   ],
-   "capa": "artes/post-e1/capa.jpg?v=202612201603"
-  },
-  {
    "id": "post-e2",
    "data": "2026-12-30",
    "titulo": "Ano Novo",
@@ -1143,6 +1097,52 @@
   }
  ],
  "standby": [
+  {
+   "id": "post-e1",
+   "data": "2026-12-24",
+   "titulo": "Natal: ideia de stories",
+   "tipo": "stories",
+   "quem": "sicella",
+   "status": "standby",
+   "versao": 3,
+   "roteiro": "Story 1 · Foto: o presépio da sua casa, de perto, com luz baixa.\n\"Há mais de dois mil anos, uma família procurava um lugar para receber quem ia chegar.\"\n\nStory 2 · Foto: um detalhe da manjedoura.\n\"Não havia lugar para eles na hospedaria. E foi numa manjedoura simples que o Natal aconteceu.\" (Lucas 2,7)\n\nStory 3 · Foto: a sua mesa posta ou a família reunida.\n\"Desde então, o Natal nos lembra que uma casa se mede pelo lugar que ela tem para quem chega.\"\n\nStory 4 · Foto: um projeto da Sife (sala de jantar ou cozinha integrada).\n\"É isso que buscamos em cada projeto: uma mesa que se estende, uma cozinha para quem quer ajudar e um canto para descansar.\"\n\nStory 5 · Foto: você, a sua família ou a equipe.\n\"Que neste Natal a sua casa tenha lugar para todos que você ama. E que Jesus esteja no centro dela.\"\n\nStory 6 · Foto: a árvore, uma vela acesa ou o logo da Sife.\n\"Feliz Natal! Com carinho, Sícella e toda a equipe Sife.\"",
+   "nota": "Sugestão de stories para o Natal (24/12), por isso fica aqui no Stand-by e não no feed. Ideia para os seus stories de Natal, sem arte pronta: você escolhe as fotos e posta do seu jeito, como já costuma fazer. A ideia é ligar a manjedoura, onde Jesus foi recebido, à casa pensada para a família: uma casa que tem lugar para todos. Sugestão de data: 24/12. Arraste para ver cada story, com o texto e a foto que combina.",
+   "historico": [
+    {
+     "versao": 1,
+     "quando": "26/11",
+     "quem": "Mari",
+     "texto": "Primeira rodada de aprovação (deck de 26/11)."
+    },
+    {
+     "versao": 2,
+     "quando": "11/12",
+     "quem": "Mari",
+     "texto": "Versão 2 com as artes e os ajustes da primeira rodada (deck de 11/12)."
+    },
+    {
+     "versao": 2,
+     "quando": "17/12",
+     "quem": "Sícella",
+     "texto": "\"É possível fazer outro post?\" No WhatsApp: \"a do Natal, pode ser outro formato?\""
+    },
+    {
+     "versao": 3,
+     "quando": "20/12",
+     "quem": "Mari",
+     "texto": "Em vez de post pronto, uma ideia de stories de Natal para você fazer com as suas fotos."
+    }
+   ],
+   "slides": [
+    "artes/post-e1/01.jpg?v=202612201603",
+    "artes/post-e1/02.jpg?v=202612201603",
+    "artes/post-e1/03.jpg?v=202612201603",
+    "artes/post-e1/04.jpg?v=202612201603",
+    "artes/post-e1/05.jpg?v=202612201603",
+    "artes/post-e1/06.jpg?v=202612201603"
+   ],
+   "capa": "artes/post-e1/capa.jpg?v=202612201603"
+  },
   {
    "id": "post-18",
    "titulo": "O pedido da família, a ideia, o resultado",
