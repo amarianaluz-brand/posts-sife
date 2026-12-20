@@ -165,7 +165,7 @@ function montarGrade() {
     if (!itens.length) itens = [el('p', { class: 'vazio' }, 'Nenhum post em stand-by.')];
   }
   g.replaceChildren(...itens);
-  $('#legenda-status').replaceChildren(...(aba === 'chat' ? [el('span', {}, 'Ideias, dúvidas e sugestões: mande aqui por texto, link ou áudio. A Mari responde nesta conversa.')] : legenda ? Object.keys(NOMES).map((k) => el('span', {}, el('i', { class: 'ponto s-' + k }), NOMES[k])) : [el('span', {}, 'Posts guardados, fora do feed por enquanto. Abra um para puxar para uma data.')]));
+  $('#legenda-status').replaceChildren(...(aba === 'chat' ? [el('span', {}, 'Conversa entre a Sícella e a Mari: ideias, dúvidas e sugestões por texto, link ou áudio.')] : legenda ? Object.keys(NOMES).map((k) => el('span', {}, el('i', { class: 'ponto s-' + k }), NOMES[k])) : [el('span', {}, 'Posts guardados, fora do feed por enquanto. Abra um para puxar para uma data.')]));
   $('#conta-aprovar').textContent = pendentes().length || '';
   montarDestaques();
   $('#conta-standby').textContent = todos().filter((p) => lugarDe(p) === 'standby').length || '';
@@ -342,13 +342,9 @@ function enviarAjuste() {
 }
 
 /* ---------- chat (ideias, dúvidas e sugestões) ----------
-   A Sícella escreve; a Mari responde no conteudo.json, em "respostas": [{"para": "<uid da mensagem>", "texto": "...", "quando": "19/12"}].
+   Todos escrevem pelo próprio app (o nome vem da tela de entrada). "respostas" no conteudo.json ainda aparece, como mensagem da Mari.
    Mensagens antigas das abas Ideias (id 'ideias') e Dúvidas (id 'duvidas') aparecem aqui também. */
 const CATEGORIAS = [['ideia', '💡 Ideia'], ['duvida', '❓ Dúvida'], ['sugestao', '✨ Sugestão'], ['gostei', '❤️ Post que gostei']];
-const RESPOSTA_BOT = { ideia: 'Anotado! Se for uma referência, conta o que você quer aproveitar dela. A Mari responde por aqui.',
-  duvida: 'Recebido. A Mari responde a sua dúvida nesta conversa.',
-  sugestao: 'Obrigada pela sugestão! A Mari vê e responde por aqui.',
-  gostei: 'Que bom! Conta o que você gostou nesse post, assim a gente aproveita na Sife.' };
 let categoria = 'ideia';
 function linkar(txt) {
   const partes = String(txt || '').split(/(https?:\/\/\S+)/g);
@@ -357,17 +353,29 @@ function linkar(txt) {
 const bolhaBot = (...c) => el('div', { class: 'bolha bot' }, ...c);
 const respostaDa = (uid) => (D.respostas || []).find((r) => r.para === uid);
 function catDa(a) { return a.categoria || (a.tipo === 'duvida' ? 'duvida' : a.resposta === 'gostei' ? 'gostei' : 'ideia'); }
+/* conversa entre as pessoas: as minhas à direita com tiques, as dos outros à esquerda com o nome.
+   ✓ = só neste aparelho (ainda enviando) · ✓✓ cinza = enviada · ✓✓ azul = alguém respondeu depois */
+const momentoDe = (a) => { const n = parseInt(String(a.uid || '').slice(0, -4), 36); return isNaN(n) ? 0 : n; };
+const souEu = (quem) => quem === (NOME || CLIENTE);
 function chatView() {
   const ac = ler().filter((a) => a.id === 'chat' || (a.id === 'duvidas' && a.tipo === 'duvida') || (a.id === 'ideias' && ['ideia', 'ideia_explica'].includes(a.tipo)));
-  const msgs = [bolhaBot('Oi' + (NOME ? ', ' + NOME : '') + '! Aqui é o nosso chat: mande ideias, dúvidas, sugestões ou um post que você gostou. Pode ser texto, link ou áudio. A Mari vê tudo e responde por aqui.')];
-  for (const a of ac) {
-    const cat = catDa(a), rot = (CATEGORIAS.find(([k]) => k === cat) || CATEGORIAS[0])[1];
-    msgs.push(el('div', { class: 'bolha eu' }, el('div', { class: 'sobre' }, autorDe(a) + ' · ' + rot + (a.post ? ' · sobre: ' + ((achar(a.post) || {}).titulo || a.post) : '')),
-      ...linkar(a.texto), a.audio ? el('div', {}, '🎙 áudio de ' + a.audio + ' s') : null,
-      el('span', { class: 'quando' }, a.quando, ' · ', el('a', { href: '#', class: 'link-desfazer', onclick: (e) => { e.preventDefault(); desfazer(a); } }, 'apagar'))));
-    const r = respostaDa(a.uid);
-    msgs.push(r ? bolhaBot(el('b', {}, 'Mari: '), ...linkar(r.texto), el('span', { class: 'quando' }, r.quando || '')) : bolhaBot(RESPOSTA_BOT[cat] || RESPOSTA_BOT.ideia));
+  const linhas = ac.map((a) => ({ a, quem: autorDe(a), t: momentoDe(a) }));
+  for (const r of D.respostas || []) {  // respostas antigas escritas no conteudo.json
+    const pai = linhas.find((l) => l.a.uid === r.para);
+    linhas.push({ a: { texto: r.texto, quando: r.quando || '', uid: '' }, quem: r.quem || 'Mari', t: pai ? pai.t + 1 : 0, fixa: true });
   }
+  linhas.sort((x, y) => x.t - y.t);
+  const msgs = linhas.map((l, i) => {
+    const a = l.a, minha = souEu(l.quem), cat = l.fixa ? null : catDa(a);
+    const rot = cat ? (CATEGORIAS.find(([k]) => k === cat) || CATEGORIAS[0])[1] : '';
+    const respondida = linhas.slice(i + 1).some((o) => o.quem !== l.quem);
+    const tique = minha && !l.fixa && el('span', { class: 'tique' + (respondida ? ' lida' : ''), title: a.local ? 'enviando' : respondida ? 'respondida' : 'enviada' }, a.local ? '✓' : '✓✓');
+    const cab = [minha ? '' : l.quem, rot, a.post ? 'sobre: ' + ((achar(a.post) || {}).titulo || a.post) : ''].filter(Boolean).join(' · ');
+    return el('div', { class: 'bolha ' + (minha ? 'eu' : 'outro') }, cab && el('div', { class: 'sobre' }, cab),
+      ...linkar(a.texto), a.audio ? el('div', {}, '🎙 áudio de ' + a.audio + ' s') : null,
+      el('span', { class: 'quando' }, a.quando, minha && !l.fixa ? [' · ', el('a', { href: '#', class: 'link-desfazer', onclick: (e) => { e.preventDefault(); desfazer(a); } }, 'apagar')] : null, tique ? [' ', tique] : null));
+  });
+  if (!msgs.length) msgs.push(el('p', { class: 'chat-vazio' }, 'Nenhuma mensagem ainda.'));
   const opcoes = [...todos().filter((p) => lugarDe(p) === 'feed').sort((x, y) => (dataDe(x) || '').localeCompare(dataDe(y) || '')), ...destaques()];
   const comp = el('div', { class: 'composer' },
     el('div', { class: 'chips', role: 'radiogroup', 'aria-label': 'Tipo de mensagem' }, CATEGORIAS.map(([k, r]) => el('button', { class: 'chip' + (k === categoria ? ' ativa' : ''), role: 'radio', 'aria-checked': String(k === categoria), onclick: (ev) => { categoria = k; const alvo = ev.currentTarget; document.querySelectorAll('.chip').forEach((x) => { const on = x === alvo; x.classList.toggle('ativa', on); x.setAttribute('aria-checked', String(on)); }); } }, r))),
@@ -375,7 +383,7 @@ function chatView() {
     el('textarea', { id: 'c-texto', placeholder: 'Escreva, cole um link ou grave um áudio' }),
     el('div', { class: 'linha' }, el('button', { class: 'gravar', id: 'c-gravar', onclick: alternarGravacao }, '🎙 Gravar áudio'), el('span', { id: 'c-tempo', class: 'dica' }),
       el('button', { class: 'enviar', onclick: enviarChat }, 'Enviar')));
-  setTimeout(() => { const t = document.querySelector('#grade .bolha:last-of-type'); if (t && aba === 'chat' && ac.length) t.scrollIntoView({ block: 'nearest' }); }, 0);
+  setTimeout(() => { const t = document.querySelector('#grade .bolha:last-of-type'); if (t && aba === 'chat' && linhas.length) t.scrollIntoView({ block: 'nearest' }); }, 0);
   return [el('div', { class: 'chat' }, msgs), comp];
 }
 function enviarChat() {

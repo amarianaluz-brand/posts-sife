@@ -160,3 +160,9 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .aviso { display: flex; align-items: center; gap: 12px; }
 .aviso[hidden] { display: none; }
 .desfazer-aviso { color: #ffd43b; font-weight: 700; padding: 0; background: none; border: 0; cursor: pointer; }
+
+/* chat entre pessoas */
+.bolha.outro { align-self: flex-start; background: var(--cinza); border-bottom-left-radius: 4px; }
+.bolha .tique { font-size: 12px; letter-spacing: -3px; color: var(--suave); margin-left: 2px; }
+.bolha .tique.lida { color: #34b7f1; }
+.chat-vazio { text-align: center; color: var(--suave); padding: 40px 16px; margin: 0; }
