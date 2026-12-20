@@ -199,7 +199,7 @@ function carrossel(p) {
     const i = Math.round(trilho.scrollLeft / trilho.clientWidth);
     if (i === trilho.atual) return; trilho.atual = i;
     contador.textContent = i + 1 + '/' + n; [...pontos.children].forEach((x, k) => x.classList.toggle('atual', k === i));
-    const sel = $('#f-slide'); if (sel) sel.value = String(i + 1);
+    const sel = $('#f-slide'); if (sel && !sel.dataset.inteiro) sel.value = String(i + 1);
   }, { passive: true });
   trilho.atual = 0; carrossel.trilho = trilho; carrossel.video = p.video ? midias[0] : null;
   if (n === 1) return [el('div', { class: 'carrossel' }, trilho)];
@@ -261,7 +261,8 @@ function desenhar() {
       el('button', { class: 'botao', onclick: usarPontoAtual }, 'Usar o ponto atual do vídeo')),
     p.video && el('div', { id: 'f-quadro' }),
     p.slides.length > 1 && !p.video && el('label', { for: 'f-slide' }, ehDestaque(p) ? 'Em qual parte?' : 'Em qual slide?'),
-    p.slides.length > 1 && !p.video && el('select', { id: 'f-slide' }, el('option', { value: '' }, ehDestaque(p) ? 'O destaque inteiro' : 'O post inteiro'), p.slides.map((_, i) => el('option', { value: i + 1 }, ehDestaque(p) ? (i ? 'Story ' + i : 'A capa') : 'Slide ' + (i + 1)))),
+    p.slides.length > 1 && !p.video && el('select', { id: 'f-slide', onchange: (e) => { e.target.dataset.inteiro = e.target.value === '' ? '1' : ''; } }, el('option', { value: '' }, ehDestaque(p) ? 'O destaque inteiro' : 'O post inteiro'), p.slides.map((_, i) => el('option', { value: i + 1 }, ehDestaque(p) ? (i ? 'Story ' + i : 'A capa') : 'Slide ' + (i + 1)))),
+    p.slides.length > 1 && !p.video && el('button', { class: 'botao', type: 'button', style: 'margin-top:10px', onclick: () => { const s = $('#f-slide'); if (s) { s.value = ''; s.dataset.inteiro = '1'; } } }, ehDestaque(p) ? 'Ajuste no destaque inteiro' : 'Ajuste no post inteiro'),
     el('label', {}, 'Fale (áudio)'),
     el('div', { class: 'gravador' }, el('button', { class: 'gravar', id: 'gravar', onclick: alternarGravacao }, '🎙 Gravar áudio'), el('span', { id: 'tempo', class: 'dica' })),
     el('label', { for: 'f-texto' }, soVoz ? 'Ou cole o roteiro escrito' : 'Ou escreva'),
@@ -315,7 +316,7 @@ function alternarForm(mostrar, modo) {
   if (mudou || !mostrar) pararGravacao(true);
   if (mudou) { const pos = carrossel.trilho ? carrossel.trilho.scrollLeft : 0; desenhar(); if (carrossel.trilho) carrossel.trilho.scrollLeft = pos; }
   const f = $('#form'); f.hidden = !mostrar; if (mostrar) alternarForm.quadro = alternarForm.quadro || '';
-  if (mostrar) { const s = $('#f-slide'); if (s && carrossel.trilho.atual) s.value = String(carrossel.trilho.atual + 1); f.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  if (mostrar) { const s = $('#f-slide'); if (s && !s.dataset.inteiro) s.value = String((carrossel.trilho.atual || 0) + 1); f.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
 }
 function usarPontoAtual() {
   const vd = carrossel.video; if (!vd) return;
