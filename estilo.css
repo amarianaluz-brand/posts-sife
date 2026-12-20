@@ -153,3 +153,10 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .entrada .cartao b { font-size: 18px; }
 .entrada .escolhas { display: flex; gap: 8px; }
 .entrada input { width: 100%; font: inherit; padding: 11px; border: 1px solid var(--linha); border-radius: 10px; }
+
+/* desfazer (19/12/2026) */
+.link-desfazer { color: var(--suave); font-size: 12px; text-decoration: underline; padding: 4px 0 0; background: none; border: 0; cursor: pointer; }
+.historico li.desfeita .texto-h { text-decoration: line-through; color: var(--suave); }
+.aviso { display: flex; align-items: center; gap: 12px; }
+.aviso[hidden] { display: none; }
+.desfazer-aviso { color: #ffd43b; font-weight: 700; padding: 0; background: none; border: 0; cursor: pointer; }

@@ -6,7 +6,8 @@ const CHAVE = 'posts-sife-v1';
 const CLIENTE = 'Sícella';
 const EQUIPE = ['Mari'];  // quem é da StudioLuz (histórico em cinza; o resto aparece na cor do cliente)
 const CHAVE_NOME = CHAVE + '-nome';
-let NOME = (() => { try { return localStorage.getItem(CHAVE_NOME) || ''; } catch { return ''; } })();
+/* o nome é perguntado a cada vez que o link é aberto (vale para a aba aberta); o último fica sugerido */
+let NOME = (() => { try { return sessionStorage.getItem(CHAVE_NOME) || ''; } catch { return ''; } })();
 const autorDe = (a) => a.autor || CLIENTE;
 const classeDe = (quem) => (EQUIPE.includes(quem) ? '' : 'cliente');
 const NOMES = { planejado: 'planejado', standby: 'stand-by', ajuste_pedido: 'ajuste pedido', ajustado: 'ajustado', aprovado: 'aprovado', no_ar: 'no ar' };
@@ -56,10 +57,17 @@ const agora = () => new Date().toLocaleString('pt-BR', { day: '2-digit', month: 
 /* ---------- estado local ---------- */
 let remotas = [];
 function lerLocal() { try { return JSON.parse(localStorage.getItem(CHAVE)) || []; } catch { return []; } }
-function ler() {
+function lerTudo() {
   const vistos = new Set(remotas.map((a) => a.uid));
   return [...remotas, ...lerLocal().filter((a) => !vistos.has(a.uid)).map((a) => ({ ...a, local: true }))];
 }
+/* desfazer não apaga nada: grava uma ação 'desfazer' que anula a ação 'alvo' */
+function desfeitas() { const m = new Map(); lerTudo().filter((a) => a.tipo === 'desfazer').forEach((a) => m.set(a.alvo, a)); return m; }
+function ler() { const d = desfeitas(); return lerTudo().filter((a) => a.tipo !== 'desfazer' && !d.has(a.uid)); }
+function historicoDe(id) { const d = desfeitas(); return lerTudo().filter((a) => a.id === id && a.tipo !== 'desfazer').map((a) => ({ ...a, desfeita: d.get(a.uid) })); }
+const resumoDe = (a) => (a.id === 'chat' || a.id === 'ideias' || a.id === 'duvidas' ? (a.texto || 'mensagem') : textoDa(a));
+function gravarDesfazer(a) { gravar({ id: a.id, tipo: 'desfazer', alvo: a.uid, versao: a.versao || 0, quando: agora(), texto: 'desfez: ' + resumoDe(a) }); avisar('Desfeito.'); if (D) { montarGrade(); if (aberto) desenhar(); } }
+function desfazer(a) { if (confirm('Desfazer isto?\n\n' + autorDe(a) + ', ' + a.quando + ': ' + resumoDe(a))) gravarDesfazer(a); }
 function arquivoB64(blob) {
   return new Promise((ok) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(',')[1]); r.onerror = () => ok(''); r.readAsDataURL(blob); });
 }
@@ -68,10 +76,11 @@ async function gravar(acao, extra = {}) {
   acao.autor = NOME || CLIENTE;
   const lista = lerLocal(); lista.push(acao);
   try { localStorage.setItem(CHAVE, JSON.stringify(lista)); } catch { /* sem armazenamento: segue só na tela */ }
-  if (!ENVIO_URL) return;
+  if (!ENVIO_URL) return acao;
   const corpo = { ...acao, ...extra };
   if (extra.audioBlob) { corpo.audioB64 = await arquivoB64(extra.audioBlob); corpo.audioMime = extra.audioBlob.type; delete corpo.audioBlob; }
   fetch(ENVIO_URL, { method: 'POST', mode: 'no-cors', body: JSON.stringify(corpo) }).then(() => setTimeout(carregarRemotas, 2500)).catch(() => {});
+  return acao;
 }
 function carregarRemotas() {
   if (!ENVIO_URL) return Promise.resolve();
@@ -100,9 +109,10 @@ function statusDe(p) {
   if (!ult) return p.status;
   return ult.tipo === 'aprovar' ? 'aprovado' : 'ajuste_pedido';
 }
-function avisar(txt) {
-  const a = $('#aviso'); a.textContent = txt; a.hidden = false;
-  clearTimeout(avisar.t); avisar.t = setTimeout(() => (a.hidden = true), 3200);
+function avisar(txt, acao) {
+  const a = $('#aviso');
+  a.replaceChildren(txt, ...(acao && acao.uid ? [el('button', { class: 'desfazer-aviso', onclick: () => { a.hidden = true; gravarDesfazer(acao); } }, 'Desfazer')] : []));
+  a.hidden = false; clearTimeout(avisar.t); avisar.t = setTimeout(() => (a.hidden = true), acao ? 7000 : 3200);
 }
 
 /* ---------- perfil e grade ---------- */
@@ -125,7 +135,7 @@ function montarDestaques() {
 function quadroPost(p) {
   const st = statusDe(p);
   const ag = agendaDe(p), mudou = ag && (ag.tipo === 'data' || ag.tipo === 'puxar');
-  const rotulo = ehDestaque(p) ? 'destaque · ' + p.nome : (p.fixado ? '📌 ' : '') + (dataDe(p) ? (mudou ? '→ ' : '') + dataCurta(dataDe(p)) + ' ' : '') + (p.tipo === 'reels' && p.quem === 'mari' ? 'reels Mari' : QUEM[p.quem]);
+  const rotulo = ehDestaque(p) ? 'destaque · ' + p.nome : (p.fixado ? '📌 ' : '') + (dataDe(p) ? (mudou ? '→ ' : '') + dataCurta(dataDe(p)) + ' ' : '') + (p.tipo === 'stories' ? 'stories Sícella' : p.tipo === 'reels' && p.quem === 'mari' ? 'reels Mari' : QUEM[p.quem]);
   const aqui = p.link ? { class: 'quadro', href: p.link, target: '_blank', rel: 'noopener' } : { class: 'quadro', onclick: () => abrir(p.id) };
   return el(p.link ? 'a' : 'button', { ...aqui, 'aria-label': p.titulo + ', ' + NOMES[st] },
     el('img', { src: p.capa, alt: '', loading: 'lazy' }),
@@ -180,7 +190,7 @@ function fechar() {
 }
 function carrossel(p) {
   const midias = p.video ? [el('video', { src: p.video, poster: p.capa, controls: true, playsinline: true, preload: 'metadata' })]
-    : p.slides.map((s, i) => el('img', { src: s, class: p.tipo === 'reels' || ehDestaque(p) ? 'vertical' : null, alt: p.tipo === 'reels' ? 'Capa do reels' : ehDestaque(p) ? (i ? 'Story ' + i : 'Capa do destaque') : 'Slide ' + (i + 1), loading: i ? 'lazy' : 'eager' }));
+    : p.slides.map((s, i) => el('img', { src: s, class: p.tipo === 'reels' || p.tipo === 'stories' || ehDestaque(p) ? 'vertical' : null, alt: p.tipo === 'reels' ? 'Capa do reels' : ehDestaque(p) ? (i ? 'Story ' + i : 'Capa do destaque') : 'Slide ' + (i + 1), loading: i ? 'lazy' : 'eager' }));
   const trilho = el('div', { class: 'trilho' }, midias);
   const n = midias.length, contador = el('span', { class: 'contador' }, '1/' + n);
   const pontos = el('div', { class: 'pontos' }, midias.map((_, i) => el('i', { class: i ? '' : 'atual' })));
@@ -208,20 +218,21 @@ function desenhar() {
     el('div', { class: 'estado' },
       el('span', { class: 'pilula' }, el('i', { class: 'ponto s-' + st }), NOMES[st]),
       el('span', { class: 'pilula' }, 'versão ' + p.versao),
-      el('span', { class: 'pilula' }, p.quem === 'mari' ? 'feito pela Mari' : 'você grava, a Mari edita'),
+      el('span', { class: 'pilula' }, p.quem === 'mari' ? 'feito pela Mari' : p.tipo === 'stories' ? 'você posta, ideia da Mari' : 'você grava, a Mari edita'),
       doCliente && oficiais.length > 0 && el('span', { class: 'pilula ok' }, '🎙 roteiro oficial enviado')),
     p.nota && el('div', { class: 'nota' }, p.nota),
     ehDestaque(p) && el('p', { class: 'dica' }, 'Arraste para ver a capa e cada story deste destaque. Aprove o destaque inteiro ou peça ajuste num story específico.'),
-    doCliente && !p.video && el('p', { class: 'dica' }, 'Aqui você aprova a CAPA e o ROTEIRO PRÉVIO deste reels. Depois, mande o roteiro oficial por áudio, do jeito que vai falar.'),
+    p.tipo === 'stories' && el('p', { class: 'dica' }, 'É só uma ideia de texto para os seus stories. Aprove, peça ajuste ou mande por áudio como pretende falar.'),
+    doCliente && p.tipo !== 'stories' && !p.video && el('p', { class: 'dica' }, 'Aqui você aprova a CAPA e o ROTEIRO PRÉVIO deste reels. Depois, mande o roteiro oficial por áudio, do jeito que vai falar.'),
     el('div', { class: 'acoes' },
-      el('button', { class: 'botao primario', disabled: st === 'aprovado', onclick: aprovar }, st === 'aprovado' ? 'Aprovado ✓' : ehDestaque(p) ? 'Aprovar o destaque' : doCliente && !p.video ? 'Aprovar capa e roteiro' : 'Aprovar versão ' + p.versao),
+      el('button', { class: 'botao primario', disabled: st === 'aprovado', onclick: aprovar }, st === 'aprovado' ? 'Aprovado ✓' : ehDestaque(p) ? 'Aprovar o destaque' : p.tipo === 'stories' ? 'Aprovar a ideia' : doCliente && !p.video ? 'Aprovar capa e roteiro' : 'Aprovar versão ' + p.versao),
       el('button', { class: 'botao', onclick: () => alternarForm(true, 'ajuste') }, 'Pedir ajuste'),
       p.video && el('button', { class: 'botao', onclick: ajusteNoMomento }, '⏸ Pedir ajuste neste momento')),
     p.drive && el('div', { class: 'acoes' }, el('a', { class: 'botao', href: p.drive, target: '_blank', rel: 'noopener' }, 'Ver / baixar o original (Drive)')),
     p.video && el('p', { class: 'dica' }, 'Para pedir ajuste num ponto do vídeo: pause nele e toque em "Pedir ajuste neste momento". Este vídeo é uma versão leve, só para aprovar.'),
     ''));
 
-  if (doCliente && p.roteiro) corpo.push(el('div', { class: 'bloco' }, el('h3', {}, 'Roteiro prévio (ideia da Mari)'),
+  if (doCliente && p.roteiro) corpo.push(el('div', { class: 'bloco' }, el('h3', {}, p.tipo === 'stories' ? 'Texto de cada story (ideia da Mari)' : 'Roteiro prévio (ideia da Mari)'),
     el('div', { class: 'roteiro' }, p.roteiro),
     el('p', { class: 'dica' }, 'É um ponto de partida. Fale com as suas palavras: grave o roteiro oficial ou diga o que mudar.'),
     el('div', { class: 'acoes' },
@@ -266,13 +277,15 @@ function desenhar() {
     el('div', { class: 'legenda-post' + (p.legenda ? '' : ' vazia') }, p.legenda || 'Legenda ainda a definir.')));
 
   const linhas = [...(p.historico || []).map((h) => ({ ...h, classe: classeDe(h.quem) })),
-    ...minhas.map((a) => ({ versao: a.versao, quando: a.quando, quem: autorDe(a), classe: classeDe(autorDe(a)), pendente: !!a.local, texto: textoDa(a), momento: a.momento, quadro: a.quadro }))];
+    ...historicoDe(p.id).map((a) => ({ versao: a.versao, quando: a.quando, quem: autorDe(a), classe: classeDe(autorDe(a)) + (a.desfeita ? ' desfeita' : ''), pendente: !!a.local, texto: textoDa(a), momento: a.momento, quadro: a.quadro, acao: a }))];
   corpo.push(el('div', { class: 'bloco' }, el('h3', {}, ehDestaque(p) ? 'Histórico deste destaque' : 'Histórico deste post'),
     linhas.length ? el('ul', { class: 'historico' }, linhas.map((h) => el('li', { class: h.classe },
       el('div', { class: 'cab' }, el('b', {}, h.quem), ' · ' + h.quando + ' · v' + h.versao, h.pendente && el('span', { class: 'pendente' }, 'só neste aparelho')),
       h.momento != null && el('button', { class: 'botao', style: 'margin:4px 0', onclick: () => irPara(h.momento) }, '▶ ir para ' + fmtT(h.momento)),
       h.quadro && el('img', { src: h.quadro, alt: 'Quadro do vídeo em ' + fmtT(h.momento || 0), style: 'width:64px;display:block;margin:4px 0;border-radius:6px' }),
-      el('div', {}, h.texto)))) : el('div', { class: 'dica' }, 'Ainda sem pedidos.')));
+      el('div', { class: 'texto-h' }, h.texto),
+      h.acao && h.acao.desfeita && el('div', { class: 'dica' }, 'Desfeito por ' + autorDe(h.acao.desfeita) + ' · ' + h.acao.desfeita.quando),
+      h.acao && !h.acao.desfeita && el('button', { class: 'link-desfazer', onclick: () => desfazer(h.acao) }, 'Desfazer')))) : el('div', { class: 'dica' }, 'Ainda sem pedidos.')));
 
   $('#folha-corpo').replaceChildren(...corpo.filter(Boolean));
 }
@@ -287,14 +300,14 @@ function textoDa(a) {
   return [rot, a.momento != null && fmtT(a.momento) + ':', a.slide && (String(a.id).startsWith('dest-') ? (a.slide === '1' ? 'Capa:' : 'Story ' + (a.slide - 1) + ':') : 'Slide ' + a.slide + ':'), a.texto, a.audio && '🎙 áudio de ' + a.audio + ' s', a.ref && 'Referência: ' + a.ref, a.fundo && 'Foto de fundo: ' + a.fundo].filter(Boolean).join(' ');
 }
 const base = (tipo, extra = {}) => ({ id: aberto.id, tipo, versao: aberto.versao, quando: agora(), ...extra });
-function aprovar() { gravar(base('aprovar')); desenhar(); avisar('Versão ' + aberto.versao + ' aprovada.'); }
-function escolher(rotulo) { gravar(base('opcao', { texto: rotulo })); desenhar(); avisar(rotulo + ' escolhida.'); }
+async function aprovar() { const a = await gravar(base('aprovar')); desenhar(); avisar('Versão ' + aberto.versao + ' aprovada.', a); }
+async function escolher(rotulo) { const a = await gravar(base('opcao', { texto: rotulo })); desenhar(); avisar(rotulo + ' escolhida.', a); }
 function mudarData(tipo) {
   const iso = $('#f-data').value; if (!iso) return avisar('Escolha uma data.');
-  gravar(base(tipo, { dataIso: iso, texto: dataCurta(iso) })); desenhar(); avisar('Pedido anotado: ' + dataCurta(iso) + '. A Mari confirma.');
+  gravar(base(tipo, { dataIso: iso, texto: dataCurta(iso) })).then((a) => { desenhar(); avisar('Pedido anotado: ' + dataCurta(iso) + '. A Mari confirma.', a); });
 }
-function pedirStandby() { gravar(base('standby')); desenhar(); avisar('Pedido anotado: o post vai para o stand-by.'); }
-function voltarFeed() { gravar(base('feed')); desenhar(); avisar('Pedido anotado: o post volta ao feed.'); }
+async function pedirStandby() { const a = await gravar(base('standby')); desenhar(); avisar('Pedido anotado: o post vai para o stand-by.', a); }
+async function voltarFeed() { const a = await gravar(base('feed')); desenhar(); avisar('Pedido anotado: o post volta ao feed.', a); }
 function alternarForm(mostrar, modo) {
   const mudou = mostrar && modo && modo !== alternarForm.modo;
   alternarForm.aberto = !!mostrar;
@@ -349,7 +362,8 @@ function chatView() {
   for (const a of ac) {
     const cat = catDa(a), rot = (CATEGORIAS.find(([k]) => k === cat) || CATEGORIAS[0])[1];
     msgs.push(el('div', { class: 'bolha eu' }, el('div', { class: 'sobre' }, autorDe(a) + ' · ' + rot + (a.post ? ' · sobre: ' + ((achar(a.post) || {}).titulo || a.post) : '')),
-      ...linkar(a.texto), a.audio ? el('div', {}, '🎙 áudio de ' + a.audio + ' s') : null, el('span', { class: 'quando' }, a.quando)));
+      ...linkar(a.texto), a.audio ? el('div', {}, '🎙 áudio de ' + a.audio + ' s') : null,
+      el('span', { class: 'quando' }, a.quando, ' · ', el('a', { href: '#', class: 'link-desfazer', onclick: (e) => { e.preventDefault(); desfazer(a); } }, 'apagar'))));
     const r = respostaDa(a.uid);
     msgs.push(r ? bolhaBot(el('b', {}, 'Mari: '), ...linkar(r.texto), el('span', { class: 'quando' }, r.quando || '')) : bolhaBot(RESPOSTA_BOT[cat] || RESPOSTA_BOT.ideia));
   }
@@ -408,23 +422,25 @@ window.addEventListener('popstate', () => { const id = decodeURIComponent(locati
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && aberto) $('#voltar').click(); });
 /* ---------- quem está usando (pedido do nome, guardado neste aparelho) ---------- */
 function mostrarNome() { $('#quem-sou').textContent = NOME ? 'Você: ' + NOME + ' · trocar' : 'Quem é você?'; }
+function ultimoNome() { try { return localStorage.getItem(CHAVE_NOME) || ''; } catch { return ''; } }
 function pedirNome(obrigatorio) {
   const fundo = el('div', { class: 'entrada' });
   const salvar = (n) => { n = String(n || '').trim(); if (!n) return avisar('Escreva o seu nome.');
-    NOME = n; try { localStorage.setItem(CHAVE_NOME, n); } catch {} fundo.remove(); mostrarNome(); if (D) { montarGrade(); if (aberto) desenhar(); } };
+    NOME = n; try { sessionStorage.setItem(CHAVE_NOME, n); localStorage.setItem(CHAVE_NOME, n); } catch {} fundo.remove(); mostrarNome(); if (D) { montarGrade(); if (aberto) desenhar(); } };
   const campo = el('input', { type: 'text', placeholder: 'Ou escreva o seu nome', autocomplete: 'name', onkeydown: (e) => { if (e.key === 'Enter') salvar(campo.value); } });
   fundo.append(el('div', { class: 'cartao' },
     el('b', {}, 'Quem está aprovando?'),
-    el('p', { class: 'dica' }, 'Assim cada aprovação e cada pedido fica registrado com o nome certo. Você só escolhe uma vez neste aparelho.'),
-    el('div', { class: 'escolhas' }, [CLIENTE, ...EQUIPE].map((n) => el('button', { class: 'botao', onclick: () => salvar(n) }, n))),
+    el('p', { class: 'dica' }, 'Assim cada aprovação e cada pedido fica registrado com o nome certo.'),
+    el('div', { class: 'escolhas' }, [CLIENTE, ...EQUIPE].map((n) => el('button', { class: 'botao' + (n === ultimoNome() ? ' primario' : ''), onclick: () => salvar(n) }, n))),
     campo, el('button', { class: 'botao azul', onclick: () => salvar(campo.value) }, 'Entrar'),
     !obrigatorio && el('button', { class: 'botao', onclick: () => fundo.remove() }, 'Cancelar')));
   document.body.append(fundo);
 }
 $('#quem-sou').addEventListener('click', () => pedirNome(false));
-mostrarNome(); if (!NOME) pedirNome(true);
+mostrarNome();
 
 fetch('posts.json', { cache: 'no-store' }).then((r) => r.json()).then((d) => {
   D = d; montarPerfil(); montarGrade(); carregarRemotas();
+  if (!NOME) pedirNome(true);
   const id = decodeURIComponent(location.hash.slice(1)); if (id && achar(id)) abrir(id, false);
 }).catch(() => { $('#grade').replaceChildren(el('p', { class: 'vazio' }, 'Não consegui carregar os posts. Atualize a página.')); });

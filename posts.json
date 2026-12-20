@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19",
+ "atualizado": "2026-12-20",
  "perfil": {
   "usuario": "sife.arquitetura",
   "nome": "Sife Arquitetura | Soluções completas",
@@ -9,38 +9,36 @@
   "seguindo": "1.164",
   "bio": [
    "🧠 Projetando sonhos físicos e emocionais",
-   "🛋️ Especialista em bem-estar e prosperidade nos ambientes",
-   "📍Projetos autorais para Brasília e todo o Brasil",
-   "SHCS CRS 502, Brasília"
+   "📍Projetos autorais para Brasília e todo o Brasil"
   ],
   "link": "forms.gle/HnEqKbg6wQ13buiC9 e mais 1",
   "destaques": [
    {
     "nome": "PROJETO PETIT",
-    "img": "artes/perfil/destaque-1.jpg?v=202612191057"
+    "img": "artes/perfil/destaque-1.jpg?v=202612201036"
    },
    {
     "nome": "Dia a dia",
-    "img": "artes/perfil/destaque-2.jpg?v=202612191057"
+    "img": "artes/perfil/destaque-2.jpg?v=202612201036"
    },
    {
     "nome": "Regularizacao",
-    "img": "artes/perfil/destaque-3.jpg?v=202612191057"
+    "img": "artes/perfil/destaque-3.jpg?v=202612201036"
    },
    {
     "nome": "Na rua",
-    "img": "artes/perfil/destaque-4.jpg?v=202612191057"
+    "img": "artes/perfil/destaque-4.jpg?v=202612201036"
    },
    {
     "nome": "Viagens",
-    "img": "artes/perfil/destaque-5.jpg?v=202612191057"
+    "img": "artes/perfil/destaque-5.jpg?v=202612201036"
    },
    {
     "nome": "Nas lojas",
-    "img": "artes/perfil/destaque-6.jpg?v=202612191057"
+    "img": "artes/perfil/destaque-6.jpg?v=202612201036"
    }
   ],
-  "avatar": "artes/perfil/avatar.jpg?v=202612191057"
+  "avatar": "artes/perfil/avatar.jpg?v=202612201036"
  },
  "destaques": [
   {
@@ -53,18 +51,18 @@
    "versao": 1,
    "nota": "",
    "slides": [
-    "artes/dest-1/01.jpg?v=202612191057",
-    "artes/dest-1/02.jpg?v=202612191057",
-    "artes/dest-1/03.jpg?v=202612191057",
-    "artes/dest-1/04.jpg?v=202612191057",
-    "artes/dest-1/05.jpg?v=202612191057",
-    "artes/dest-1/06.jpg?v=202612191057",
-    "artes/dest-1/07.jpg?v=202612191057",
-    "artes/dest-1/08.jpg?v=202612191057",
-    "artes/dest-1/09.jpg?v=202612191057"
+    "artes/dest-1/01.jpg?v=202612201036",
+    "artes/dest-1/02.jpg?v=202612201036",
+    "artes/dest-1/03.jpg?v=202612201036",
+    "artes/dest-1/04.jpg?v=202612201036",
+    "artes/dest-1/05.jpg?v=202612201036",
+    "artes/dest-1/06.jpg?v=202612201036",
+    "artes/dest-1/07.jpg?v=202612201036",
+    "artes/dest-1/08.jpg?v=202612201036",
+    "artes/dest-1/09.jpg?v=202612201036"
    ],
-   "bolinha": "artes/dest-1/bolinha.jpg?v=202612191057",
-   "capa": "artes/dest-1/capa.jpg?v=202612191057"
+   "bolinha": "artes/dest-1/bolinha.jpg?v=202612201036",
+   "capa": "artes/dest-1/capa.jpg?v=202612201036"
   },
   {
    "id": "dest-2",
@@ -76,18 +74,18 @@
    "versao": 1,
    "nota": "",
    "slides": [
-    "artes/dest-2/01.jpg?v=202612191057",
-    "artes/dest-2/02.jpg?v=202612191057",
-    "artes/dest-2/03.jpg?v=202612191057",
-    "artes/dest-2/04.jpg?v=202612191057",
-    "artes/dest-2/05.jpg?v=202612191057",
-    "artes/dest-2/06.jpg?v=202612191057",
-    "artes/dest-2/07.jpg?v=202612191057",
-    "artes/dest-2/08.jpg?v=202612191057",
-    "artes/dest-2/09.jpg?v=202612191057"
+    "artes/dest-2/01.jpg?v=202612201036",
+    "artes/dest-2/02.jpg?v=202612201036",
+    "artes/dest-2/03.jpg?v=202612201036",
+    "artes/dest-2/04.jpg?v=202612201036",
+    "artes/dest-2/05.jpg?v=202612201036",
+    "artes/dest-2/06.jpg?v=202612201036",
+    "artes/dest-2/07.jpg?v=202612201036",
+    "artes/dest-2/08.jpg?v=202612201036",
+    "artes/dest-2/09.jpg?v=202612201036"
    ],
-   "bolinha": "artes/dest-2/bolinha.jpg?v=202612191057",
-   "capa": "artes/dest-2/capa.jpg?v=202612191057"
+   "bolinha": "artes/dest-2/bolinha.jpg?v=202612201036",
+   "capa": "artes/dest-2/capa.jpg?v=202612201036"
   },
   {
    "id": "dest-3",
@@ -99,19 +97,19 @@
    "versao": 1,
    "nota": "",
    "slides": [
-    "artes/dest-3/01.jpg?v=202612191057",
-    "artes/dest-3/02.jpg?v=202612191057",
-    "artes/dest-3/03.jpg?v=202612191057",
-    "artes/dest-3/04.jpg?v=202612191057",
-    "artes/dest-3/05.jpg?v=202612191057",
-    "artes/dest-3/06.jpg?v=202612191057",
-    "artes/dest-3/07.jpg?v=202612191057",
-    "artes/dest-3/08.jpg?v=202612191057",
-    "artes/dest-3/09.jpg?v=202612191057",
-    "artes/dest-3/10.jpg?v=202612191057"
+    "artes/dest-3/01.jpg?v=202612201036",
+    "artes/dest-3/02.jpg?v=202612201036",
+    "artes/dest-3/03.jpg?v=202612201036",
+    "artes/dest-3/04.jpg?v=202612201036",
+    "artes/dest-3/05.jpg?v=202612201036",
+    "artes/dest-3/06.jpg?v=202612201036",
+    "artes/dest-3/07.jpg?v=202612201036",
+    "artes/dest-3/08.jpg?v=202612201036",
+    "artes/dest-3/09.jpg?v=202612201036",
+    "artes/dest-3/10.jpg?v=202612201036"
    ],
-   "bolinha": "artes/dest-3/bolinha.jpg?v=202612191057",
-   "capa": "artes/dest-3/capa.jpg?v=202612191057"
+   "bolinha": "artes/dest-3/bolinha.jpg?v=202612201036",
+   "capa": "artes/dest-3/capa.jpg?v=202612201036"
   },
   {
    "id": "dest-4",
@@ -123,19 +121,19 @@
    "versao": 1,
    "nota": "",
    "slides": [
-    "artes/dest-4/01.jpg?v=202612191057",
-    "artes/dest-4/02.jpg?v=202612191057",
-    "artes/dest-4/03.jpg?v=202612191057",
-    "artes/dest-4/04.jpg?v=202612191057",
-    "artes/dest-4/05.jpg?v=202612191057",
-    "artes/dest-4/06.jpg?v=202612191057",
-    "artes/dest-4/07.jpg?v=202612191057",
-    "artes/dest-4/08.jpg?v=202612191057",
-    "artes/dest-4/09.jpg?v=202612191057",
-    "artes/dest-4/10.jpg?v=202612191057"
+    "artes/dest-4/01.jpg?v=202612201036",
+    "artes/dest-4/02.jpg?v=202612201036",
+    "artes/dest-4/03.jpg?v=202612201036",
+    "artes/dest-4/04.jpg?v=202612201036",
+    "artes/dest-4/05.jpg?v=202612201036",
+    "artes/dest-4/06.jpg?v=202612201036",
+    "artes/dest-4/07.jpg?v=202612201036",
+    "artes/dest-4/08.jpg?v=202612201036",
+    "artes/dest-4/09.jpg?v=202612201036",
+    "artes/dest-4/10.jpg?v=202612201036"
    ],
-   "bolinha": "artes/dest-4/bolinha.jpg?v=202612191057",
-   "capa": "artes/dest-4/capa.jpg?v=202612191057"
+   "bolinha": "artes/dest-4/bolinha.jpg?v=202612201036",
+   "capa": "artes/dest-4/capa.jpg?v=202612201036"
   },
   {
    "id": "dest-5",
@@ -147,16 +145,16 @@
    "versao": 1,
    "nota": "",
    "slides": [
-    "artes/dest-5/01.jpg?v=202612191057",
-    "artes/dest-5/02.jpg?v=202612191057",
-    "artes/dest-5/03.jpg?v=202612191057",
-    "artes/dest-5/04.jpg?v=202612191057",
-    "artes/dest-5/05.jpg?v=202612191057",
-    "artes/dest-5/06.jpg?v=202612191057",
-    "artes/dest-5/07.jpg?v=202612191057"
+    "artes/dest-5/01.jpg?v=202612201036",
+    "artes/dest-5/02.jpg?v=202612201036",
+    "artes/dest-5/03.jpg?v=202612201036",
+    "artes/dest-5/04.jpg?v=202612201036",
+    "artes/dest-5/05.jpg?v=202612201036",
+    "artes/dest-5/06.jpg?v=202612201036",
+    "artes/dest-5/07.jpg?v=202612201036"
    ],
-   "bolinha": "artes/dest-5/bolinha.jpg?v=202612191057",
-   "capa": "artes/dest-5/capa.jpg?v=202612191057"
+   "bolinha": "artes/dest-5/bolinha.jpg?v=202612201036",
+   "capa": "artes/dest-5/capa.jpg?v=202612201036"
   }
  ],
  "posts": [
@@ -190,20 +188,20 @@
     }
    ],
    "slides": [
-    "artes/post-1/01.jpg?v=202612191057",
-    "artes/post-1/02.jpg?v=202612191057",
-    "artes/post-1/03.jpg?v=202612191057",
-    "artes/post-1/04.jpg?v=202612191057",
-    "artes/post-1/05.jpg?v=202612191057",
-    "artes/post-1/06.jpg?v=202612191057",
-    "artes/post-1/07.jpg?v=202612191057",
-    "artes/post-1/08.jpg?v=202612191057",
-    "artes/post-1/09.jpg?v=202612191057",
-    "artes/post-1/10.jpg?v=202612191057",
-    "artes/post-1/11.jpg?v=202612191057",
-    "artes/post-1/12.jpg?v=202612191057"
+    "artes/post-1/01.jpg?v=202612201036",
+    "artes/post-1/02.jpg?v=202612201036",
+    "artes/post-1/03.jpg?v=202612201036",
+    "artes/post-1/04.jpg?v=202612201036",
+    "artes/post-1/05.jpg?v=202612201036",
+    "artes/post-1/06.jpg?v=202612201036",
+    "artes/post-1/07.jpg?v=202612201036",
+    "artes/post-1/08.jpg?v=202612201036",
+    "artes/post-1/09.jpg?v=202612201036",
+    "artes/post-1/10.jpg?v=202612201036",
+    "artes/post-1/11.jpg?v=202612201036",
+    "artes/post-1/12.jpg?v=202612201036"
    ],
-   "capa": "artes/post-1/capa.jpg?v=202612191057"
+   "capa": "artes/post-1/capa.jpg?v=202612201036"
   },
   {
    "id": "post-2",
@@ -236,14 +234,14 @@
    ],
    "fixado": 3,
    "slides": [
-    "artes/post-2/01.jpg?v=202612191057",
-    "artes/post-2/02.jpg?v=202612191057",
-    "artes/post-2/03.jpg?v=202612191057",
-    "artes/post-2/04.jpg?v=202612191057",
-    "artes/post-2/05.jpg?v=202612191057",
-    "artes/post-2/06.jpg?v=202612191057"
+    "artes/post-2/01.jpg?v=202612201036",
+    "artes/post-2/02.jpg?v=202612201036",
+    "artes/post-2/03.jpg?v=202612201036",
+    "artes/post-2/04.jpg?v=202612201036",
+    "artes/post-2/05.jpg?v=202612201036",
+    "artes/post-2/06.jpg?v=202612201036"
    ],
-   "capa": "artes/post-2/capa.jpg?v=202612191057"
+   "capa": "artes/post-2/capa.jpg?v=202612201036"
   },
   {
    "id": "post-3",
@@ -277,9 +275,9 @@
     }
    ],
    "slides": [
-    "artes/post-3/01.jpg?v=202612191057"
+    "artes/post-3/01.jpg?v=202612201036"
    ],
-   "capa": "artes/post-3/capa.jpg?v=202612191057"
+   "capa": "artes/post-3/capa.jpg?v=202612201036"
   },
   {
    "id": "post-4",
@@ -313,9 +311,9 @@
     }
    ],
    "slides": [
-    "artes/post-4/01.jpg?v=202612191057"
+    "artes/post-4/01.jpg?v=202612201036"
    ],
-   "capa": "artes/post-4/capa.jpg?v=202612191057"
+   "capa": "artes/post-4/capa.jpg?v=202612201036"
   },
   {
    "id": "post-5",
@@ -349,22 +347,22 @@
    ],
    "fixado": 1,
    "slides": [
-    "artes/post-5/01.jpg?v=202612191057",
-    "artes/post-5/02.jpg?v=202612191057",
-    "artes/post-5/03.jpg?v=202612191057",
-    "artes/post-5/04.jpg?v=202612191057",
-    "artes/post-5/05.jpg?v=202612191057",
-    "artes/post-5/06.jpg?v=202612191057",
-    "artes/post-5/07.jpg?v=202612191057",
-    "artes/post-5/08.jpg?v=202612191057",
-    "artes/post-5/09.jpg?v=202612191057",
-    "artes/post-5/10.jpg?v=202612191057",
-    "artes/post-5/11.jpg?v=202612191057",
-    "artes/post-5/12.jpg?v=202612191057",
-    "artes/post-5/13.jpg?v=202612191057",
-    "artes/post-5/14.jpg?v=202612191057"
+    "artes/post-5/01.jpg?v=202612201036",
+    "artes/post-5/02.jpg?v=202612201036",
+    "artes/post-5/03.jpg?v=202612201036",
+    "artes/post-5/04.jpg?v=202612201036",
+    "artes/post-5/05.jpg?v=202612201036",
+    "artes/post-5/06.jpg?v=202612201036",
+    "artes/post-5/07.jpg?v=202612201036",
+    "artes/post-5/08.jpg?v=202612201036",
+    "artes/post-5/09.jpg?v=202612201036",
+    "artes/post-5/10.jpg?v=202612201036",
+    "artes/post-5/11.jpg?v=202612201036",
+    "artes/post-5/12.jpg?v=202612201036",
+    "artes/post-5/13.jpg?v=202612201036",
+    "artes/post-5/14.jpg?v=202612201036"
    ],
-   "capa": "artes/post-5/capa.jpg?v=202612191057"
+   "capa": "artes/post-5/capa.jpg?v=202612201036"
   },
   {
    "id": "post-20",
@@ -373,9 +371,9 @@
    "tipo": "carrossel",
    "quem": "mari",
    "status": "ajuste_pedido",
-   "versao": 2,
-   "legenda": "Se você chegou até aqui, espero que fique!\n\nEu sou a Sícella Fernandes, Arquiteta e Urbanista, e uma pergunta guia o meu trabalho:\n\n\"Se eu não entendo sobre pessoas, como poderei projetar para elas?\"\n\nQuando entendemos a importância do nosso ofício, tudo fica mais claro, e repassar isso a quem servimos é fácil. Primeiro, eu escuto. Depois, planejo o caminho (eu acho muito chique planejar!) e conduzo cada etapa junto com a minha equipe.\n\nSe você está pensando em construir ou reformar, vamos agendar uma reunião? Me chame no direct ou, se preferir, no link da bio.",
-   "nota": "A Mari está trocando a foto da capa por uma de 2024 (cabelo para trás) e aplicando os cards 5 e 7. Falta você responder: Se a primeira conversa é feita por ela; se \"50 minutos sobre a vida e 10 sobre o projeto\" continua verdadeiro; a passagem por construtoras e o ano de 2025 no card 3.",
+   "versao": 3,
+   "legenda": "Se você chegou até aqui, espero que fique!\n\nEu sou a Sícella Fernandes, Arquiteta e Urbanista, e uma pergunta guia o meu trabalho:\n\n\"Se eu não entendo sobre pessoas, como poderei projetar para elas?\"\n\nQuando entendemos a importância do nosso ofício, tudo fica mais claro, e repassar isso a quem servimos é fácil. Primeiro, eu escuto. Depois, planejo o caminho (eu acho muito elegante planejar!) e conduzo cada etapa junto com a minha equipe.\n\nSe você está pensando em construir ou reformar, vamos agendar uma reunião? Me chame no direct ou, se preferir, no link da bio.",
+   "nota": "Capa com a foto que você escolheu (sentada, de gola alta preta, cabelo para trás). Cards 5 (aspas) e 7 (\"muito elegante planejar\") e a legenda já ajustados. Falta você responder: se a primeira conversa é feita por você; se \"50 minutos sobre a vida e 10 sobre o projeto\" continua verdadeiro; a passagem por construtoras e o ano de 2025 no card 3.",
    "historico": [
     {
      "versao": 1,
@@ -394,34 +392,39 @@
      "quando": "17/12",
      "quem": "Sícella",
      "texto": "\"Mari, vamos trocar essa foto por uma minha de 2024, com o cabelo pra trás? Quero impacto. Acho o meu sorriso muito ruim nessa.\" Card 5: colocou a frase entre aspas. Card 7: \"Eu acho muito elegante planejar!\"."
+    },
+    {
+     "versao": 3,
+     "quando": "20/12",
+     "quem": "Mari",
+     "texto": "Capa com a foto que você colou no deck (sentada, gola alta preta, cabelo para trás). Card 5 com aspas, card 7 e legenda com \"Eu acho muito elegante planejar!\"."
     }
    ],
    "fixado": 2,
    "slides": [
-    "artes/post-20/01.jpg?v=202612191057",
-    "artes/post-20/02.jpg?v=202612191057",
-    "artes/post-20/03.jpg?v=202612191057",
-    "artes/post-20/04.jpg?v=202612191057",
-    "artes/post-20/05.jpg?v=202612191057",
-    "artes/post-20/06.jpg?v=202612191057",
-    "artes/post-20/07.jpg?v=202612191057",
-    "artes/post-20/08.jpg?v=202612191057",
-    "artes/post-20/09.jpg?v=202612191057",
-    "artes/post-20/10.jpg?v=202612191057"
+    "artes/post-20/01.jpg?v=202612201036",
+    "artes/post-20/02.jpg?v=202612201036",
+    "artes/post-20/03.jpg?v=202612201036",
+    "artes/post-20/04.jpg?v=202612201036",
+    "artes/post-20/05.jpg?v=202612201036",
+    "artes/post-20/06.jpg?v=202612201036",
+    "artes/post-20/07.jpg?v=202612201036",
+    "artes/post-20/08.jpg?v=202612201036",
+    "artes/post-20/09.jpg?v=202612201036",
+    "artes/post-20/10.jpg?v=202612201036"
    ],
-   "capa": "artes/post-20/capa.jpg?v=202612191057"
+   "capa": "artes/post-20/capa.jpg?v=202612201036"
   },
   {
    "id": "post-e1",
-   "data": "2026-12-22",
-   "titulo": "Natal",
-   "tipo": "reels",
+   "data": "2026-12-24",
+   "titulo": "Natal: ideia de stories",
+   "tipo": "stories",
    "quem": "sicella",
-   "status": "ajuste_pedido",
-   "versao": 2,
-   "legenda": "No Natal, a casa mais bonita é aquela em que todos cabem à mesa!\n\nUma mesa que se estende, uma cozinha que acolhe quem quer ajudar, um espaço para as crianças e um canto para quem deseja descansar. Receber bem também é uma questão de projeto.\n\nToda a equipe da Sife deseja a você um Natal com a família reunida, com gratidão por tudo o que este ano construiu.\n\nQuando chegar a hora de pensar na sua casa, estaremos por aqui. Chama a gente no direct ou, se preferir, no WhatsApp do link da bio.",
-   "roteiro": "Texto da capa: A casa onde todos cabem à mesa.\n\nRoteiro (25 a 30 s):\n1. Gancho: \"No Natal, a casa mais bonita é aquela em que todos cabem à mesa.\"\n\n2. \"A mesa que estica, a cozinha que recebe ajuda, o canto onde as crianças brincam e ninguém tropeça.\"\n\n3. \"Isso acontece porque alguém pensou em quem chega.\"\n\n4. Fecho: \"Que a sua casa receba bem quem você ama. E, quando chegar a hora de pensar nela, chama a gente no direct ou, se preferir, no WhatsApp do link da bio.\"\n\nOrientações:\nTexto na tela\n\"A casa onde todos cabem à mesa.\"\n\nComo gravar\nTakes de mesa posta em projeto liberado ou na sua casa, sem rostos de terceiros. Sem decoração exagerada.\n\nAtenção na fala\nFé no subtexto (família reunida, gratidão). Sem ostentação.\n\nPara confirmar\n[CONFIRMAR] Onde gravar a mesa posta e o prazo de resposta das mensagens no fim do ano.",
-   "nota": "Você pediu outro formato para o Natal. A Mari vai trazer uma opção nova aqui. Validade: 22/12.",
+   "status": "planejado",
+   "versao": 3,
+   "roteiro": "Story 1 · Foto: o presépio da sua casa, de perto, com luz baixa.\n\"Há mais de dois mil anos, uma família procurava um lugar para receber quem ia chegar.\"\n\nStory 2 · Foto: um detalhe da manjedoura.\n\"Não havia lugar para eles na hospedaria. E foi numa manjedoura simples que o Natal aconteceu.\" (Lucas 2,7)\n\nStory 3 · Foto: a sua mesa posta ou a família reunida.\n\"Desde então, o Natal nos lembra que uma casa se mede pelo lugar que ela tem para quem chega.\"\n\nStory 4 · Foto: um projeto da Sife (sala de jantar ou cozinha integrada).\n\"É isso que buscamos em cada projeto: uma mesa que se estende, uma cozinha para quem quer ajudar e um canto para descansar.\"\n\nStory 5 · Foto: você, a sua família ou a equipe.\n\"Que neste Natal a sua casa tenha lugar para todos que você ama. E que Jesus esteja no centro dela.\"\n\nStory 6 · Foto: a árvore, uma vela acesa ou o logo da Sife.\n\"Feliz Natal! Com carinho, Sícella e toda a equipe Sife.\"",
+   "nota": "Ideia para os seus stories de Natal, sem arte pronta: você escolhe as fotos e posta do seu jeito, como já costuma fazer. A ideia é ligar a manjedoura, onde Jesus foi recebido, à casa pensada para a família: uma casa que tem lugar para todos. Sugestão de data: 24/12. Arraste para ver cada story, com o texto e a foto que combina.",
    "historico": [
     {
      "versao": 1,
@@ -440,12 +443,23 @@
      "quando": "17/12",
      "quem": "Sícella",
      "texto": "\"É possível fazer outro post?\" No WhatsApp: \"a do Natal, pode ser outro formato?\""
+    },
+    {
+     "versao": 3,
+     "quando": "20/12",
+     "quem": "Mari",
+     "texto": "Em vez de post pronto, uma ideia de stories de Natal para você fazer com as suas fotos."
     }
    ],
    "slides": [
-    "artes/post-e1/01.jpg?v=202612191057"
+    "artes/post-e1/01.jpg?v=202612201036",
+    "artes/post-e1/02.jpg?v=202612201036",
+    "artes/post-e1/03.jpg?v=202612201036",
+    "artes/post-e1/04.jpg?v=202612201036",
+    "artes/post-e1/05.jpg?v=202612201036",
+    "artes/post-e1/06.jpg?v=202612201036"
    ],
-   "capa": "artes/post-e1/capa.jpg?v=202612191057"
+   "capa": "artes/post-e1/capa.jpg?v=202612201036"
   },
   {
    "id": "post-e2",
@@ -479,9 +493,9 @@
     }
    ],
    "slides": [
-    "artes/post-e2/01.jpg?v=202612191057"
+    "artes/post-e2/01.jpg?v=202612201036"
    ],
-   "capa": "artes/post-e2/capa.jpg?v=202612191057"
+   "capa": "artes/post-e2/capa.jpg?v=202612201036"
   },
   {
    "id": "post-e3",
@@ -508,17 +522,17 @@
     }
    ],
    "slides": [
-    "artes/post-e3/01.jpg?v=202612191057",
-    "artes/post-e3/02.jpg?v=202612191057",
-    "artes/post-e3/03.jpg?v=202612191057",
-    "artes/post-e3/04.jpg?v=202612191057",
-    "artes/post-e3/05.jpg?v=202612191057",
-    "artes/post-e3/06.jpg?v=202612191057",
-    "artes/post-e3/07.jpg?v=202612191057",
-    "artes/post-e3/08.jpg?v=202612191057",
-    "artes/post-e3/09.jpg?v=202612191057"
+    "artes/post-e3/01.jpg?v=202612201036",
+    "artes/post-e3/02.jpg?v=202612201036",
+    "artes/post-e3/03.jpg?v=202612201036",
+    "artes/post-e3/04.jpg?v=202612201036",
+    "artes/post-e3/05.jpg?v=202612201036",
+    "artes/post-e3/06.jpg?v=202612201036",
+    "artes/post-e3/07.jpg?v=202612201036",
+    "artes/post-e3/08.jpg?v=202612201036",
+    "artes/post-e3/09.jpg?v=202612201036"
    ],
-   "capa": "artes/post-e3/capa.jpg?v=202612191057"
+   "capa": "artes/post-e3/capa.jpg?v=202612201036"
   },
   {
    "id": "post-6",
@@ -551,9 +565,9 @@
     }
    ],
    "slides": [
-    "artes/post-6/01.jpg?v=202612191057"
+    "artes/post-6/01.jpg?v=202612201036"
    ],
-   "capa": "artes/post-6/capa.jpg?v=202612191057"
+   "capa": "artes/post-6/capa.jpg?v=202612201036"
   },
   {
    "id": "post-7",
@@ -579,18 +593,18 @@
     }
    ],
    "slides": [
-    "artes/post-7/01.jpg?v=202612191057",
-    "artes/post-7/02.jpg?v=202612191057",
-    "artes/post-7/03.jpg?v=202612191057",
-    "artes/post-7/04.jpg?v=202612191057",
-    "artes/post-7/05.jpg?v=202612191057",
-    "artes/post-7/06.jpg?v=202612191057",
-    "artes/post-7/07.jpg?v=202612191057",
-    "artes/post-7/08.jpg?v=202612191057",
-    "artes/post-7/09.jpg?v=202612191057",
-    "artes/post-7/10.jpg?v=202612191057"
+    "artes/post-7/01.jpg?v=202612201036",
+    "artes/post-7/02.jpg?v=202612201036",
+    "artes/post-7/03.jpg?v=202612201036",
+    "artes/post-7/04.jpg?v=202612201036",
+    "artes/post-7/05.jpg?v=202612201036",
+    "artes/post-7/06.jpg?v=202612201036",
+    "artes/post-7/07.jpg?v=202612201036",
+    "artes/post-7/08.jpg?v=202612201036",
+    "artes/post-7/09.jpg?v=202612201036",
+    "artes/post-7/10.jpg?v=202612201036"
    ],
-   "capa": "artes/post-7/capa.jpg?v=202612191057"
+   "capa": "artes/post-7/capa.jpg?v=202612201036"
   },
   {
    "id": "post-8",
@@ -623,9 +637,9 @@
     }
    ],
    "slides": [
-    "artes/post-8/01.jpg?v=202612191057"
+    "artes/post-8/01.jpg?v=202612201036"
    ],
-   "capa": "artes/post-8/capa.jpg?v=202612191057"
+   "capa": "artes/post-8/capa.jpg?v=202612201036"
   },
   {
    "id": "post-9",
@@ -651,17 +665,17 @@
     }
    ],
    "slides": [
-    "artes/post-9/01.jpg?v=202612191057",
-    "artes/post-9/02.jpg?v=202612191057",
-    "artes/post-9/03.jpg?v=202612191057",
-    "artes/post-9/04.jpg?v=202612191057",
-    "artes/post-9/05.jpg?v=202612191057",
-    "artes/post-9/06.jpg?v=202612191057",
-    "artes/post-9/07.jpg?v=202612191057",
-    "artes/post-9/08.jpg?v=202612191057",
-    "artes/post-9/09.jpg?v=202612191057"
+    "artes/post-9/01.jpg?v=202612201036",
+    "artes/post-9/02.jpg?v=202612201036",
+    "artes/post-9/03.jpg?v=202612201036",
+    "artes/post-9/04.jpg?v=202612201036",
+    "artes/post-9/05.jpg?v=202612201036",
+    "artes/post-9/06.jpg?v=202612201036",
+    "artes/post-9/07.jpg?v=202612201036",
+    "artes/post-9/08.jpg?v=202612201036",
+    "artes/post-9/09.jpg?v=202612201036"
    ],
-   "capa": "artes/post-9/capa.jpg?v=202612191057"
+   "capa": "artes/post-9/capa.jpg?v=202612201036"
   },
   {
    "id": "post-10",
@@ -695,9 +709,9 @@
     }
    ],
    "slides": [
-    "artes/post-10/01.jpg?v=202612191057"
+    "artes/post-10/01.jpg?v=202612201036"
    ],
-   "capa": "artes/post-10/capa.jpg?v=202612191057"
+   "capa": "artes/post-10/capa.jpg?v=202612201036"
   },
   {
    "id": "post-11",
@@ -724,16 +738,16 @@
     }
    ],
    "slides": [
-    "artes/post-11/01.jpg?v=202612191057",
-    "artes/post-11/02.jpg?v=202612191057",
-    "artes/post-11/03.jpg?v=202612191057",
-    "artes/post-11/04.jpg?v=202612191057",
-    "artes/post-11/05.jpg?v=202612191057",
-    "artes/post-11/06.jpg?v=202612191057",
-    "artes/post-11/07.jpg?v=202612191057",
-    "artes/post-11/08.jpg?v=202612191057"
+    "artes/post-11/01.jpg?v=202612201036",
+    "artes/post-11/02.jpg?v=202612201036",
+    "artes/post-11/03.jpg?v=202612201036",
+    "artes/post-11/04.jpg?v=202612201036",
+    "artes/post-11/05.jpg?v=202612201036",
+    "artes/post-11/06.jpg?v=202612201036",
+    "artes/post-11/07.jpg?v=202612201036",
+    "artes/post-11/08.jpg?v=202612201036"
    ],
-   "capa": "artes/post-11/capa.jpg?v=202612191057"
+   "capa": "artes/post-11/capa.jpg?v=202612201036"
   },
   {
    "id": "post-12",
@@ -766,9 +780,9 @@
     }
    ],
    "slides": [
-    "artes/post-12/01.jpg?v=202612191057"
+    "artes/post-12/01.jpg?v=202612201036"
    ],
-   "capa": "artes/post-12/capa.jpg?v=202612191057"
+   "capa": "artes/post-12/capa.jpg?v=202612201036"
   },
   {
    "id": "post-13",
@@ -795,17 +809,17 @@
     }
    ],
    "slides": [
-    "artes/post-13/01.jpg?v=202612191057",
-    "artes/post-13/02.jpg?v=202612191057",
-    "artes/post-13/03.jpg?v=202612191057",
-    "artes/post-13/04.jpg?v=202612191057",
-    "artes/post-13/05.jpg?v=202612191057",
-    "artes/post-13/06.jpg?v=202612191057",
-    "artes/post-13/07.jpg?v=202612191057",
-    "artes/post-13/08.jpg?v=202612191057",
-    "artes/post-13/09.jpg?v=202612191057"
+    "artes/post-13/01.jpg?v=202612201036",
+    "artes/post-13/02.jpg?v=202612201036",
+    "artes/post-13/03.jpg?v=202612201036",
+    "artes/post-13/04.jpg?v=202612201036",
+    "artes/post-13/05.jpg?v=202612201036",
+    "artes/post-13/06.jpg?v=202612201036",
+    "artes/post-13/07.jpg?v=202612201036",
+    "artes/post-13/08.jpg?v=202612201036",
+    "artes/post-13/09.jpg?v=202612201036"
    ],
-   "capa": "artes/post-13/capa.jpg?v=202612191057"
+   "capa": "artes/post-13/capa.jpg?v=202612201036"
   },
   {
    "id": "post-14",
@@ -832,9 +846,9 @@
     }
    ],
    "slides": [
-    "artes/post-14/01.jpg?v=202612191057"
+    "artes/post-14/01.jpg?v=202612201036"
    ],
-   "capa": "artes/post-14/capa.jpg?v=202612191057"
+   "capa": "artes/post-14/capa.jpg?v=202612201036"
   },
   {
    "id": "post-15",
@@ -860,16 +874,16 @@
     }
    ],
    "slides": [
-    "artes/post-15/01.jpg?v=202612191057",
-    "artes/post-15/02.jpg?v=202612191057",
-    "artes/post-15/03.jpg?v=202612191057",
-    "artes/post-15/04.jpg?v=202612191057",
-    "artes/post-15/05.jpg?v=202612191057",
-    "artes/post-15/06.jpg?v=202612191057",
-    "artes/post-15/07.jpg?v=202612191057",
-    "artes/post-15/08.jpg?v=202612191057"
+    "artes/post-15/01.jpg?v=202612201036",
+    "artes/post-15/02.jpg?v=202612201036",
+    "artes/post-15/03.jpg?v=202612201036",
+    "artes/post-15/04.jpg?v=202612201036",
+    "artes/post-15/05.jpg?v=202612201036",
+    "artes/post-15/06.jpg?v=202612201036",
+    "artes/post-15/07.jpg?v=202612201036",
+    "artes/post-15/08.jpg?v=202612201036"
    ],
-   "capa": "artes/post-15/capa.jpg?v=202612191057"
+   "capa": "artes/post-15/capa.jpg?v=202612201036"
   },
   {
    "id": "post-16",
@@ -896,9 +910,9 @@
     }
    ],
    "slides": [
-    "artes/post-16/01.jpg?v=202612191057"
+    "artes/post-16/01.jpg?v=202612201036"
    ],
-   "capa": "artes/post-16/capa.jpg?v=202612191057"
+   "capa": "artes/post-16/capa.jpg?v=202612201036"
   },
   {
    "id": "post-17",
@@ -925,9 +939,9 @@
     }
    ],
    "slides": [
-    "artes/post-17/01.jpg?v=202612191057"
+    "artes/post-17/01.jpg?v=202612201036"
    ],
-   "capa": "artes/post-17/capa.jpg?v=202612191057"
+   "capa": "artes/post-17/capa.jpg?v=202612201036"
   },
   {
    "id": "post-19",
@@ -954,9 +968,9 @@
     }
    ],
    "slides": [
-    "artes/post-19/01.jpg?v=202612191057"
+    "artes/post-19/01.jpg?v=202612201036"
    ],
-   "capa": "artes/post-19/capa.jpg?v=202612191057"
+   "capa": "artes/post-19/capa.jpg?v=202612201036"
   },
   {
    "id": "post-21",
@@ -983,9 +997,9 @@
     }
    ],
    "slides": [
-    "artes/post-21/01.jpg?v=202612191057"
+    "artes/post-21/01.jpg?v=202612201036"
    ],
-   "capa": "artes/post-21/capa.jpg?v=202612191057"
+   "capa": "artes/post-21/capa.jpg?v=202612201036"
   },
   {
    "id": "post-22",
@@ -1012,18 +1026,18 @@
     }
    ],
    "slides": [
-    "artes/post-22/01.jpg?v=202612191057",
-    "artes/post-22/02.jpg?v=202612191057",
-    "artes/post-22/03.jpg?v=202612191057",
-    "artes/post-22/04.jpg?v=202612191057",
-    "artes/post-22/05.jpg?v=202612191057",
-    "artes/post-22/06.jpg?v=202612191057",
-    "artes/post-22/07.jpg?v=202612191057",
-    "artes/post-22/08.jpg?v=202612191057",
-    "artes/post-22/09.jpg?v=202612191057",
-    "artes/post-22/10.jpg?v=202612191057"
+    "artes/post-22/01.jpg?v=202612201036",
+    "artes/post-22/02.jpg?v=202612201036",
+    "artes/post-22/03.jpg?v=202612201036",
+    "artes/post-22/04.jpg?v=202612201036",
+    "artes/post-22/05.jpg?v=202612201036",
+    "artes/post-22/06.jpg?v=202612201036",
+    "artes/post-22/07.jpg?v=202612201036",
+    "artes/post-22/08.jpg?v=202612201036",
+    "artes/post-22/09.jpg?v=202612201036",
+    "artes/post-22/10.jpg?v=202612201036"
    ],
-   "capa": "artes/post-22/capa.jpg?v=202612191057"
+   "capa": "artes/post-22/capa.jpg?v=202612201036"
   },
   {
    "id": "post-24",
@@ -1049,17 +1063,17 @@
     }
    ],
    "slides": [
-    "artes/post-24/01.jpg?v=202612191057",
-    "artes/post-24/02.jpg?v=202612191057",
-    "artes/post-24/03.jpg?v=202612191057",
-    "artes/post-24/04.jpg?v=202612191057",
-    "artes/post-24/05.jpg?v=202612191057",
-    "artes/post-24/06.jpg?v=202612191057",
-    "artes/post-24/07.jpg?v=202612191057",
-    "artes/post-24/08.jpg?v=202612191057",
-    "artes/post-24/09.jpg?v=202612191057"
+    "artes/post-24/01.jpg?v=202612201036",
+    "artes/post-24/02.jpg?v=202612201036",
+    "artes/post-24/03.jpg?v=202612201036",
+    "artes/post-24/04.jpg?v=202612201036",
+    "artes/post-24/05.jpg?v=202612201036",
+    "artes/post-24/06.jpg?v=202612201036",
+    "artes/post-24/07.jpg?v=202612201036",
+    "artes/post-24/08.jpg?v=202612201036",
+    "artes/post-24/09.jpg?v=202612201036"
    ],
-   "capa": "artes/post-24/capa.jpg?v=202612191057"
+   "capa": "artes/post-24/capa.jpg?v=202612201036"
   },
   {
    "id": "post-n1",
@@ -1086,17 +1100,17 @@
     }
    ],
    "slides": [
-    "artes/post-n1/01.jpg?v=202612191057",
-    "artes/post-n1/02.jpg?v=202612191057",
-    "artes/post-n1/03.jpg?v=202612191057",
-    "artes/post-n1/04.jpg?v=202612191057",
-    "artes/post-n1/05.jpg?v=202612191057",
-    "artes/post-n1/06.jpg?v=202612191057",
-    "artes/post-n1/07.jpg?v=202612191057",
-    "artes/post-n1/08.jpg?v=202612191057",
-    "artes/post-n1/09.jpg?v=202612191057"
+    "artes/post-n1/01.jpg?v=202612201036",
+    "artes/post-n1/02.jpg?v=202612201036",
+    "artes/post-n1/03.jpg?v=202612201036",
+    "artes/post-n1/04.jpg?v=202612201036",
+    "artes/post-n1/05.jpg?v=202612201036",
+    "artes/post-n1/06.jpg?v=202612201036",
+    "artes/post-n1/07.jpg?v=202612201036",
+    "artes/post-n1/08.jpg?v=202612201036",
+    "artes/post-n1/09.jpg?v=202612201036"
    ],
-   "capa": "artes/post-n1/capa.jpg?v=202612191057"
+   "capa": "artes/post-n1/capa.jpg?v=202612201036"
   },
   {
    "id": "post-n2",
@@ -1123,9 +1137,9 @@
     }
    ],
    "slides": [
-    "artes/post-n2/01.jpg?v=202612191057"
+    "artes/post-n2/01.jpg?v=202612201036"
    ],
-   "capa": "artes/post-n2/capa.jpg?v=202612191057"
+   "capa": "artes/post-n2/capa.jpg?v=202612201036"
   }
  ],
  "standby": [
@@ -1153,17 +1167,17 @@
     }
    ],
    "slides": [
-    "artes/post-18/01.jpg?v=202612191057",
-    "artes/post-18/02.jpg?v=202612191057",
-    "artes/post-18/03.jpg?v=202612191057",
-    "artes/post-18/04.jpg?v=202612191057",
-    "artes/post-18/05.jpg?v=202612191057",
-    "artes/post-18/06.jpg?v=202612191057",
-    "artes/post-18/07.jpg?v=202612191057",
-    "artes/post-18/08.jpg?v=202612191057",
-    "artes/post-18/09.jpg?v=202612191057"
+    "artes/post-18/01.jpg?v=202612201036",
+    "artes/post-18/02.jpg?v=202612201036",
+    "artes/post-18/03.jpg?v=202612201036",
+    "artes/post-18/04.jpg?v=202612201036",
+    "artes/post-18/05.jpg?v=202612201036",
+    "artes/post-18/06.jpg?v=202612201036",
+    "artes/post-18/07.jpg?v=202612201036",
+    "artes/post-18/08.jpg?v=202612201036",
+    "artes/post-18/09.jpg?v=202612201036"
    ],
-   "capa": "artes/post-18/capa.jpg?v=202612191057"
+   "capa": "artes/post-18/capa.jpg?v=202612201036"
   },
   {
    "id": "post-23",
@@ -1189,9 +1203,9 @@
     }
    ],
    "slides": [
-    "artes/post-23/01.jpg?v=202612191057"
+    "artes/post-23/01.jpg?v=202612201036"
    ],
-   "capa": "artes/post-23/capa.jpg?v=202612191057"
+   "capa": "artes/post-23/capa.jpg?v=202612201036"
   }
  ],
  "no_ar": [
@@ -1199,74 +1213,80 @@
    "link": "https://www.instagram.com/sife.arquitetura/p/Ddbxv5zBGz3/",
    "tipo": "carrossel",
    "fixado": false,
-   "capa": "artes/no-ar/01.jpg?v=202612191057"
+   "capa": "artes/no-ar/01.jpg?v=202612201036"
   },
   {
    "link": "https://www.instagram.com/sife.arquitetura/p/DUEBhl6EWr-/",
    "tipo": "carrossel",
    "fixado": false,
-   "capa": "artes/no-ar/02.jpg?v=202612191057"
+   "capa": "artes/no-ar/02.jpg?v=202612201036"
   },
   {
    "link": "https://www.instagram.com/sife.arquitetura/p/DPAAl9JEmOG/",
    "tipo": "carrossel",
    "fixado": false,
-   "capa": "artes/no-ar/03.jpg?v=202612191057"
+   "capa": "artes/no-ar/03.jpg?v=202612201036"
   },
   {
    "link": "https://www.instagram.com/aline.abdalla/reel/DgIrk74sbKD/",
    "tipo": "reels",
    "fixado": false,
-   "capa": "artes/no-ar/04.jpg?v=202612191057"
+   "capa": "artes/no-ar/04.jpg?v=202612201036"
   },
   {
    "link": "https://www.instagram.com/sicellafernandes/p/DcHxJHuCWnk/",
    "tipo": "carrossel",
    "fixado": false,
-   "capa": "artes/no-ar/05.jpg?v=202612191057"
+   "capa": "artes/no-ar/05.jpg?v=202612201036"
   },
   {
    "link": "https://www.instagram.com/sicellafernandes/p/DblR0rcjuly/",
    "tipo": "carrossel",
    "fixado": false,
-   "capa": "artes/no-ar/06.jpg?v=202612191057"
+   "capa": "artes/no-ar/06.jpg?v=202612201036"
   },
   {
    "link": "https://www.instagram.com/sicellafernandes/reel/DbdKXsxx8lP/",
    "tipo": "reels",
    "fixado": false,
-   "capa": "artes/no-ar/07.jpg?v=202612191057"
+   "capa": "artes/no-ar/07.jpg?v=202612201036"
   },
   {
    "link": "https://www.instagram.com/sicellafernandes/p/DbSAZsWDYo0/",
    "tipo": "carrossel",
    "fixado": false,
-   "capa": "artes/no-ar/08.jpg?v=202612191057"
+   "capa": "artes/no-ar/08.jpg?v=202612201036"
   },
   {
    "link": "https://www.instagram.com/sicellafernandes/reel/DbKBMsGNg3k/",
    "tipo": "reels",
    "fixado": false,
-   "capa": "artes/no-ar/09.jpg?v=202612191057"
+   "capa": "artes/no-ar/09.jpg?v=202612201036"
   },
   {
    "link": "https://www.instagram.com/sicellafernandes/p/DZAsgukiSf1/",
    "tipo": "carrossel",
    "fixado": false,
-   "capa": "artes/no-ar/10.jpg?v=202612191057"
+   "capa": "artes/no-ar/10.jpg?v=202612201036"
   },
   {
    "link": "https://www.instagram.com/sicellafernandes/reel/DY5g4FypxvX/",
    "tipo": "reels",
    "fixado": false,
-   "capa": "artes/no-ar/11.jpg?v=202612191057"
+   "capa": "artes/no-ar/11.jpg?v=202612201036"
   },
   {
    "link": "https://www.instagram.com/sife.arquitetura/reel/DY23pwShYWx/",
    "tipo": "reels",
    "fixado": false,
-   "capa": "artes/no-ar/12.jpg?v=202612191057"
+   "capa": "artes/no-ar/12.jpg?v=202612201036"
   }
  ],
- "respostas": []
+ "respostas": [
+  {
+   "para": "mxui19bwsbxh",
+   "quando": "20/12",
+   "texto": "Combinado, Sícella! Tirei da bio a frase do especialista e o endereço, e ficou só o que você aprovou. A foto de perfil voltou ao logo nas cores da marca: azul e marrom sobre fundo gelo. Está aqui no topo do app para você ver."
+  }
+ ]
 }
